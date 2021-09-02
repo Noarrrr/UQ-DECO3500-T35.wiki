@@ -30,7 +30,7 @@
     * [Keyu Bai](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Keyu-Bai)
     * [Yiting Liu](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Yiting-Liu)
     * [Yuanbo Zheng](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Yuanbo-Zheng)
-    * [Aditya Samuel Hadinata](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Yuanbo-Zheng)
+    * [Aditya Samuel Hadinata](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Aditya-Samuel-Hadinata)
 * [Requirements]()
  
 ## Initial prototype
