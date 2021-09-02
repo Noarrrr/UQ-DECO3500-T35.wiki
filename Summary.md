@@ -1,1 +1,0 @@
-What is the problem/opportunity space and how did you address it?
