@@ -26,7 +26,7 @@
     * [Digital ethnography](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Digital-ethnography)
     * [YoungSeob Lee](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/YoungSeob-Lee)
     * [ZhiRan Huang](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/ZhiRan-Huang)
-    * [Yu Wang]()
+    * [Yu Wang](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Yu-Wang)
     * [Keyu Bai]()
     * [Yiting Liu]()
     * [Yuanbo Zheng]()
