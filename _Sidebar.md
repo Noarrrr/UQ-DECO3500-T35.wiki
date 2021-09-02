@@ -4,7 +4,7 @@
     * [Introduction of the prototype]
     * [Summary]
     * [Process]
-    * [List]
+    * [List: division of work]
 
 ## Important document
 * [Design Process Overview](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
