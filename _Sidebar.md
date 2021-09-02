@@ -12,7 +12,7 @@
 
 ## Meeting Log
 
-* [Meeting log](2021-09-02)
+* [Meeting log](https://miro.com/app/board/o9J_lz-IVCI=/)
 
 
 ## Research & requirements
