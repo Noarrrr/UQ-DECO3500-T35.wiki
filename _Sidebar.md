@@ -1,3 +1,6 @@
+## Outline
+* [Outline of wiki page](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+
 ## Meeting Log
 
 [2021 09 02](2021-09-02)
