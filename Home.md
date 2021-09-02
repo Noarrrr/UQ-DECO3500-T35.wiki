@@ -1,1 +1,1 @@
-Home page
+Welcome! This the home of Team T35!
