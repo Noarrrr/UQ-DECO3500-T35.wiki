@@ -3,12 +3,12 @@
 [2021 09 02](2021-09-02)
 
 
-## Research & requirement
+## Research & requirements
  
 * [reserch](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-    * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [requirement](http://onevcat.github.io/Kingfisher/)
+    * [academic studies](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
+    * [other](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+* [requirements](http://onevcat.github.io/Kingfisher/)
  
 ## Initial prototype
 * [story board](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
