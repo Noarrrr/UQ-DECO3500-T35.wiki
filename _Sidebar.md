@@ -24,7 +24,7 @@
     * [Academic studies](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Academic-studies)
     * [Exist sollutions](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Exist-sollutions)
     * [Digital ethnography](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Digital-ethnography)
-    * Individual study
+    Individual study
     * [YoungSeob Lee](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/YoungSeob-Lee)
     * [ZhiRan Huang](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/ZhiRan-Huang)
     * [Yu Wang](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Yu-Wang)
@@ -32,7 +32,7 @@
     * [Yiting Liu](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Yiting-Liu)
     * [Yuanbo Zheng](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Yuanbo-Zheng)
     * [Aditya Samuel Hadinata](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Aditya-Samuel-Hadinata)
-* [Requirements]()
+* [Requirements](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Requirements)
  
 ## Initial prototype
 * [story board]
