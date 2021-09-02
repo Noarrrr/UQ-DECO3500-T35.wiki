@@ -41,9 +41,17 @@
 
 ## Evaluation 1
 * [protocal 1](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [evaluation_data1](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
+* [evaluation_data 1](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
 * [evaluation_analyse 1 & refine 1](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
 
 ## Poster & Promotional material
 * [Poster](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
 * [Promotional material](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
+
+## Final prototype
+* [Final prototype](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
+
+## Evaluation 2
+* [protocal 2](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
+* [evaluation_data 2](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
+* [evaluation_analyse 2 & refine 2](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
