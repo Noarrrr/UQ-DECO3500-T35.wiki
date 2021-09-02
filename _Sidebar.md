@@ -21,7 +21,7 @@
 ## Research & requirements
  
 * Reserch (on going)
-    * [Academic studies]()
+    * [Academic studies](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Academic-studies)
     * [Exist sollutions]()
     * [Digital ethnography]()
     * [YoungSeob Lee]()
