@@ -44,7 +44,7 @@
 * [evaluation_analyse 1 & refine 1](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
 
 ## Poster & Promotional material
-* [Poster](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
+* [Poster](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Conference-poster)
 * [Promotional material](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
 
 ## Final prototype
