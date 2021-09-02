@@ -20,7 +20,7 @@
 
 ## Research & requirements
  
-* [Reserch (on going)]
+* Reserch (on going)
     * [Academic studies]()
     * [Exist sollutions]()
     * [Digital ethnography]()
