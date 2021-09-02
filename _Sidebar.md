@@ -1,5 +1,14 @@
 ## Outline
 * [Outline of wiki page](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+    * [Links to Poster & promotional]
+    * [Introduction of the prototype]
+    * [Summary]
+    * [Process]
+    * [List]
+
+## Important document
+* [Design Process Overview](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+* [Other parts of the prototype](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
 
 ## Meeting Log
 
