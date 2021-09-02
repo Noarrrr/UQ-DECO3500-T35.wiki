@@ -28,3 +28,8 @@
 * [protocal 1](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
 * [evaluation_data1](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
 * [evaluation_analyse 1](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
+
+## Stand-up
+* [Week 8: record and outcomes](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
+* [Week 10: record and outcomes](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
+
