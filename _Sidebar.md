@@ -7,7 +7,16 @@
  
 * [Reserch (on going)](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
     * [academic studies](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [other](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+    * [Digital ethnography](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+    * [Exist sollutions](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+    * [member 1](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+    * [member 1](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+    * [member 2](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+    * [member 3](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+    * [member 4](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+    * [member 5](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+    * [member 6](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+    * [member 7](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 * [Requirements](http://onevcat.github.io/Kingfisher/)
  
 ## Initial prototype
