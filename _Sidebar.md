@@ -7,48 +7,48 @@
     * [List: division of work]
 
 ## Important document
-* [Design Process Overview](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-* [Other parts of the prototype](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+* [Design Process Overview]()
+* [Other parts of the prototype]()
 
 ## Meeting Log
 
 * [Meeting log](https://miro.com/app/board/o9J_lz-IVCI=/)
 
 ## Stand-up
-* [Week 8: record and outcomes](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [Week 10: record and outcomes](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
+* [Week 8: record and outcomes]()
+* [Week 10: record and outcomes]()
 
 ## Research & requirements
  
-* [Reserch (on going)](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-    * [Academic studies](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [Exist sollutions](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-    * [Digital ethnography](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-    * [YoungSeob Lee](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-    * [ZhiRan Huang](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-    * [Yu Wang](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-    * [Keyu Bai](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-    * [Yiting Liu](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-    * [Yuanbo Zheng](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-    * [Aditya Samuel Hadinata](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [Requirements](http://onevcat.github.io/Kingfisher/)
+* [Reserch (on going)]
+    * [Academic studies]()
+    * [Exist sollutions]()
+    * [Digital ethnography]()
+    * [YoungSeob Lee]()
+    * [ZhiRan Huang]()
+    * [Yu Wang]()
+    * [Keyu Bai]()
+    * [Yiting Liu]()
+    * [Yuanbo Zheng]()
+    * [Aditya Samuel Hadinata]()
+* [Requirements]()
  
 ## Initial prototype
-* [story board](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [wireframe](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [Initial prototype](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
+* [story board]
+* [wireframe]
+* [Initial prototype](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Initial-prototype)
 
 ## Evaluation 1
-* [protocal 1](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [evaluation_data 1](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [evaluation_analyse 1 & refine 1](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
+* [protocal 1]()
+* [evaluation_data 1]()
+* [evaluation_analyse 1 & refine 1]()
 
 ## Poster & Promotional material
 * [Poster](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Conference-poster)
-* [Promotional material](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
+* [Promotional material]()
 
 ## Final prototype
-* [Final prototype](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
+* [Final prototype]()
 
 ## Evaluation 2
 * [protocal 2](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
