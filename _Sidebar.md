@@ -22,7 +22,7 @@
  
 * Reserch (on going)
     * [Academic studies](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Academic-studies)
-    * [Exist sollutions]()
+    * [Exist sollutions](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Exist-sollutions)
     * [Digital ethnography]()
     * [YoungSeob Lee]()
     * [ZhiRan Huang]()
