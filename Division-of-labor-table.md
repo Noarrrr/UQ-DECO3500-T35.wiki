@@ -1,1 +1,0 @@
-Include a list of who did what in the project. 
