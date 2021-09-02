@@ -22,8 +22,8 @@
  
 * [Reserch (on going)](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
     * [Academic studies](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [Digital ethnography](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
     * [Exist sollutions](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+    * [Digital ethnography](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
     * [YoungSeob Lee](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
     * [ZhiRan Huang](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
     * [Yu Wang](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
