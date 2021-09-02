@@ -1,5 +1,5 @@
 ## Outline
-* [Outline of wiki page](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+* [Outline of wiki page](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Outline)
     * [Links to Poster & promotional]
     * [Introduction of the prototype]
     * [Summary]
