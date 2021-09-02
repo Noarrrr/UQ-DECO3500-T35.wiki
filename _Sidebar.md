@@ -27,10 +27,10 @@
     * [YoungSeob Lee](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/YoungSeob-Lee)
     * [ZhiRan Huang](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/ZhiRan-Huang)
     * [Yu Wang](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Yu-Wang)
-    * [Keyu Bai](UQ-DECO3500-T35/wiki/Keyu-Bai)
-    * [Yiting Liu](UQ-DECO3500-T35/wiki/Yiting-Liu)
-    * [Yuanbo Zheng](UQ-DECO3500-T35/wiki/Yuanbo-Zheng)
-    * [Aditya Samuel Hadinata](UQ-DECO3500-T35/wiki/Yuanbo-Zheng)
+    * [Keyu Bai](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Keyu-Bai)
+    * [Yiting Liu](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Yiting-Liu)
+    * [Yuanbo Zheng](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Yuanbo-Zheng)
+    * [Aditya Samuel Hadinata](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Yuanbo-Zheng)
 * [Requirements]()
  
 ## Initial prototype
