@@ -12,7 +12,7 @@
 
 ## Meeting Log
 
-[2021 09 02](2021-09-02)
+* [Meeting log](2021-09-02)
 
 
 ## Research & requirements
