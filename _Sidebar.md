@@ -27,7 +27,7 @@
     * [YoungSeob Lee](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/YoungSeob-Lee)
     * [ZhiRan Huang](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/ZhiRan-Huang)
     * [Yu Wang](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Yu-Wang)
-    * [Keyu Bai]()
+    * [Keyu Bai](Keyu Bai)
     * [Yiting Liu]()
     * [Yuanbo Zheng]()
     * [Aditya Samuel Hadinata]
