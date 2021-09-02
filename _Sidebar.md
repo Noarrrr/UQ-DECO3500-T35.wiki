@@ -11,5 +11,6 @@
 * [requirement](http://onevcat.github.io/Kingfisher/)
  
 ## Initial prototype
- 
-* [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
+* [story board](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
+* [wireframe](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
+* [Initial prototype](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
