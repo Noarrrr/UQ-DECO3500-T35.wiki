@@ -14,6 +14,9 @@
 
 * [Meeting log](https://miro.com/app/board/o9J_lz-IVCI=/)
 
+## Stand-up
+* [Week 8: record and outcomes](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
+* [Week 10: record and outcomes](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
 
 ## Research & requirements
  
@@ -39,9 +42,8 @@
 ## Evaluation 1
 * [protocal 1](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
 * [evaluation_data1](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [evaluation_analyse 1](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
+* [evaluation_analyse 1 & refine 1](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
 
-## Stand-up
-* [Week 8: record and outcomes](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [Week 10: record and outcomes](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-
+## Poster & Promotional material
+* [Poster](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
+* [Promotional material](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
