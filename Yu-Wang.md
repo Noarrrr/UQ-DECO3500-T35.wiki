@@ -8,6 +8,7 @@ The development of counter-disaster systems was facilitated by Twitter and many 
 Whenever we found a new product, we recorded the system on our registry, utilizing a cloud spreadsheet service by Google.
 
 We detected 162 counter-disaster systems for the earthquake, … In March, the systems totaled up to 103, …, and 66 systems were released within a week of the earthquake. 
+![Japan App list](https://github.com/Noarrrr/UQ-DECO3500-T35/blob/pic_research/01japan_app.jpg?raw=true)
 
 
 
