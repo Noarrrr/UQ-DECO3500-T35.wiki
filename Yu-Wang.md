@@ -1,5 +1,7 @@
 **Paper 1**
+
 How geeks responded to a catastrophic disaster of a high-tech country: rapid development of counter-disaster systems for the great east Japan earthquake of March 2011. 
+
 DOI:https://doi.org/10.1145/2079360.2079369
 
 … in the first few days of the disaster, very little information was delivered from the damaged cities on the coast line via traditional media. Instead, information was transmitted from the effected areas through SNS (Social Networking Services), such as Twitter [19], Facebook [3], 
@@ -9,13 +11,17 @@ The development of counter-disaster systems was facilitated by Twitter and many 
 Whenever we found a new product, we recorded the system on our registry, utilizing a cloud spreadsheet service by Google.
 
 We detected 162 counter-disaster systems for the earthquake, … In March, the systems totaled up to 103, …, and 66 systems were released within a week of the earthquake. 
+
 ![Japan App list](https://github.com/Noarrrr/UQ-DECO3500-T35/blob/pic_research/01japan_app.jpg?raw=true)
 
 
 
 **Existing systems 1**
+
 **Google person finder**
+
 Google, a top innovator in the Internet era, has a world-wide project for crisis response named “Google Crisis Response”, which was operated during several recent disasters. Right after the earthquake hit Tokyo, engineers in their Japanese office initiated the response program to start up a variety of web services for crisis management, coordinating with Google engineers around the world. The first service they released was the Google Person Finder [4], which is a simple database service that stores missing person information, as well as information of identified people. GPF system users can search for a missing person in the database, or may register the person when confirmed alive (or dead). Google coordinated with local governments in victim areas in order to raise awareness for their services, and they also requested press companies (on Mar 16) and cell-phone carriers (on Mar 17) to share their refugee databases. These efforts confirmed their dominance in the market of people search, which was of great need in the early phase of the disaster.
+
 ![google person finder](https://github.com/Noarrrr/UQ-DECO3500-T35/blob/pic_research/02GooglePersonFinder.jpg?raw=true)
 
 
