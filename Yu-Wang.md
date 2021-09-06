@@ -1,5 +1,6 @@
 **Paper 1**
-How geeks responded to a catastrophic disaster of a high-tech country: rapid development of counter-disaster systems for the great east Japan earthquake of March 2011. DOI:https://doi.org/10.1145/2079360.2079369
+**How geeks responded to a catastrophic disaster of a high-tech country: rapid development of counter-disaster systems for the great east Japan earthquake of March 2011. **
+DOI:https://doi.org/10.1145/2079360.2079369
 
 … in the first few days of the disaster, very little information was delivered from the damaged cities on the coast line via traditional media. Instead, information was transmitted from the effected areas through SNS (Social Networking Services), such as Twitter [19], Facebook [3], 
 
@@ -13,5 +14,7 @@ We detected 162 counter-disaster systems for the earthquake, … In March, the s
 
 
 **Existing systems 1**
-Google person finder
+**Google person finder**
+
+
 
