@@ -16,7 +16,7 @@ We detected 162 counter-disaster systems for the earthquake, … In March, the s
 **Existing systems 1**
 **Google person finder**
 
-https://github.com/Noarrrr/UQ-DECO3500-T35/blob/pic_research/02GooglePersonFinder.jpg?raw=true
+![google person finder](https://github.com/Noarrrr/UQ-DECO3500-T35/blob/pic_research/02GooglePersonFinder.jpg?raw=true)
 
 
 
