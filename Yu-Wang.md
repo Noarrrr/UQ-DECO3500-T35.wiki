@@ -1,6 +1,6 @@
 ## Paper
 
-How geeks responded to a catastrophic disaster of a high-tech country: rapid development of counter-disaster systems for the great east Japan earthquake of March 2011. 
+### How geeks responded to a catastrophic disaster of a high-tech country: rapid development of counter-disaster systems for the great east Japan earthquake of March 2011. 
 
 DOI:https://doi.org/10.1145/2079360.2079369
 
@@ -16,7 +16,7 @@ We detected** 162 counter-disaster systems** for the earthquake, … In March, t
 
 ## Existing systems
 
-**Google person finder**
+### Google person finder
 
 Google, a top innovator in the Internet era, has a world-wide project for crisis response named “**Google Crisis Response**”, which was operated during several recent disasters. Right after the earthquake hit Tokyo, engineers in their Japanese office initiated the response program to start up a variety of web services for crisis management, coordinating with Google engineers around the world. The first service they released was the Google Person Finder [4], which is a simple database service that stores missing person information, as well as information of identified people. GPF system users can search for a missing person in the database, or may register the person when confirmed alive (or dead). Google coordinated with local governments in victim areas in order to raise awareness for their services, and they also requested press companies (on Mar 16) and cell-phone carriers (on Mar 17) to share their refugee databases. These efforts confirmed their dominance in the market of people search, which was of great need in the early phase of the disaster.
 
@@ -24,16 +24,16 @@ Google, a top innovator in the Internet era, has a world-wide project for crisis
 
 ## Other Evidence
 
-**Best people search finder services and engines 2021**
+### Best people search finder services and engines 2021**
 
 https://www.techradar.com/best/best-people-search-finder-services-and-engines
 
-**Au. Government -- Community Safety**
+### Au. Government -- Community Safety
 
 https://www.ga.gov.au/scientific-topics/community-safety/bushfire
 
 
-**US FEMA: A CITIZEN’S GUIDE TO DISASTER ASSISTANCE**
+### US FEMA: A CITIZEN’S GUIDE TO DISASTER ASSISTANCE**
 
 https://training.fema.gov/emiweb/downloads/is7complete.pdf
 
