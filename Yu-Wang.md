@@ -1,4 +1,4 @@
-**Paper**
+# **Paper**
 
 How geeks responded to a catastrophic disaster of a high-tech country: rapid development of counter-disaster systems for the great east Japan earthquake of March 2011. 
 
