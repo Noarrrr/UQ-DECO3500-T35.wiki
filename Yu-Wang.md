@@ -29,5 +29,10 @@ Google, a top innovator in the Internet era, has a world-wide project for crisis
 
 https://www.techradar.com/best/best-people-search-finder-services-and-engines
 
+US FEMA: A CITIZEN’S GUIDE TO DISASTER ASSISTANCE
+https://training.fema.gov/emiweb/downloads/is7complete.pdf
+
+![US framework](https://github.com/Noarrrr/UQ-DECO3500-T35/blob/pic_research/03USA%20framework.jpg?raw=true)
+
 
 
