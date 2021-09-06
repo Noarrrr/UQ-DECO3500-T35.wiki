@@ -1,4 +1,4 @@
-# **Paper**
+### Paper
 
 How geeks responded to a catastrophic disaster of a high-tech country: rapid development of counter-disaster systems for the great east Japan earthquake of March 2011. 
 
@@ -15,7 +15,7 @@ We detected** 162 counter-disaster systems** for the earthquake, … In March, t
 ![Japan App list](https://github.com/Noarrrr/UQ-DECO3500-T35/blob/pic_research/01japan_app.jpg?raw=true)
 
 
-**Existing systems**
+### Existing systems
 
 **Google person finder**
 
@@ -23,7 +23,7 @@ Google, a top innovator in the Internet era, has a world-wide project for crisis
 
 ![google person finder](https://github.com/Noarrrr/UQ-DECO3500-T35/blob/pic_research/02GooglePersonFinder.jpg?raw=true)
 
-**Other Evidence:**
+### Other Evidence
 
 **Best people search finder services and engines 2021**
 
