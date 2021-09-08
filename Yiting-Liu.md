@@ -1,4 +1,4 @@
-## Related Projects
+# Related Projects
 
 ### Rescue information system for earthquake disasters based on MANET emergency communication platform
 https://doi-org.ezproxy.library.uq.edu.au/10.1145/1582379.1582511
