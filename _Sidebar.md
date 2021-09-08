@@ -36,7 +36,7 @@
 ## Initial prototype
 * [story board]
 * [wireframe]
-* [Initial prototype]
+* [Initial prototype](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Initial-prototype)
 
 ## Evaluation 1
 * [protocal 1]
