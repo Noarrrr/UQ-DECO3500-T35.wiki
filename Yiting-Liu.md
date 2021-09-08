@@ -1,4 +1,8 @@
-# Related Projects
+## Importance
+United Nations https://news.un.org/en/story/2021/09/1098662
+> "According to the agencies' Atlas of Mortality and Economic Losses from Weather, Climate and Water Extremes, from 1970 to 2019, these natural hazards accounted for 50 per cent of all disasters, 45 per cent of all reported deaths and 74 per cent of all reported economic losses."
+
+## Related Projects
 
 ### Rescue information system for earthquake disasters based on MANET emergency communication platform
 https://doi-org.ezproxy.library.uq.edu.au/10.1145/1582379.1582511
