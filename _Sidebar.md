@@ -11,7 +11,7 @@
 * [Other parts of the prototype]
 
 ## Meeting Log
-[Week 6](Week-6)
+* [Meeting log]
 
 ## Stand-up
 * [Week 8: record and outcomes](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Week-8:-record-and-outcomes)
