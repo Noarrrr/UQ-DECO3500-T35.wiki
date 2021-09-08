@@ -19,3 +19,7 @@ https://doi-org.ezproxy.library.uq.edu.au/10.1145/3167020.3167052
 https://mds.marshall.edu/cgi/viewcontent.cgi?article=2181&context=etd
 > “In this paper,
 we propose a smartphone-based self-rescue system, also referred to as RescueMe, to assist the operations of disaster rescue and relief. The basic idea of RescueMe is that a set of smartphones carried by survivors trapped or buried under the collapsed infrastructure forms into a one-hop network and sends out distress signals in an energy-efficient manner to nearby rescue crews to assist rescue operations. We evaluate the proposed approach through extensive simulation experiments and compare its performance with the existing scheme TeamPhone. The simulation results show that the proposed approach can significantly reduce the schedule vacancy of broadcasting distress signals and improve the discovery probability with very little sacrifice of network lifetime, and indicate a potentially viable approach to expedite disaster rescue and relief operations. ”
+
+## What should be included in the help information
+https://reliefweb.int/sites/reliefweb.int/files/resources/753BA3EC98D0AE21852576A40078B90C-PAHO_CommGuide_ResponseTeams_dec09.pdf (p53)
+The name, gender, population type, health status and needs of the person who needs help shall be provided.
