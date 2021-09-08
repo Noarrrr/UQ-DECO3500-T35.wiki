@@ -1,10 +1,11 @@
-We create a plan for the whole project on the Miro [https://miro.com/app/board/o9J_lz-IVCI=/](https://miro.com/app/board/o9J_lz-IVCI=/).
+
+**We create a plan for the whole project on the Miro [https://miro.com/app/board/o9J_lz-IVCI=/](https://miro.com/app/board/o9J_lz-IVCI=/).**
 
 ## Week 5
 
 Date :  29 Aug            Platform: Zoom
 
-### Items Discussed/ Work On:
+**Items Discussed/ Work On:**
 
 1. Build a team, sign the team charter,  introduce team member's strength
 
@@ -12,7 +13,7 @@ Date :  29 Aug            Platform: Zoom
 
 3. Discuss the division of work
 
-### Plan To Be Completed By next week:
+**Tasks To Be Completed By next week:**
 
 1. Finish the Assessment B
 
@@ -20,7 +21,7 @@ Date :  29 Aug            Platform: Zoom
 
 Date :  3 Sep           Platform: Zoom & Mirror & GitHub
 
-### Items Discussed/ Work On:
+**Items Discussed/ Work On:**
 
 1. Discuss and refine the Assessment B - domain research
 
@@ -28,9 +29,27 @@ Date :  3 Sep           Platform: Zoom & Mirror & GitHub
 
 3. Discuss how to using GitHub
 
-### Plan To Be Completed By next week:
+**Tasks To Be Completed By next week:**
 
 1. submit the Assessment B
 
 2. build the structure of our project on Github and start our work on research/find requirement
+
+## Week 7
+
+Date :  8 Sep          Platform: Guilded
+
+**Items Discussed/ Work On:**
+
+1. discuss the process of research
+
+2. discuss the initial prototype
+
+3. discuss the
+
+**Tasks To Be Completed By next week:**
+
+1. Discuss the draft of prototype in team
+
+2. prepare the stand-up
 
