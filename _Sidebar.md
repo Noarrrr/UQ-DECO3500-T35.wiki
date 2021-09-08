@@ -33,14 +33,15 @@
     * [Aditya Samuel Hadinata](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Aditya-Samuel-Hadinata)
  
 ## Initial prototype
+* [Initial prototype](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Initial-prototype)
 * [story board](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Story-board)
 * [wireframe](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Wireframe)
-* [Initial prototype](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Initial-prototype)
+
 
 ## Evaluation 1
-* [protocal 1](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Protocal1)
-* [evaluation_data 1]
-* [evaluation_analyse 1 & refine 1]
+* [Protocal 1](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Protocal1)
+* [Evaluation_data 1]
+* [Evaluation_analyse 1 & refine 1]
 
 ## Poster & Promotional material
 * [Poster]
