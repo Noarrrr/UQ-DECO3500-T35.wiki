@@ -10,11 +10,6 @@
 * [Design Process Overview]
 * [Other parts of the prototype]
 
-## [Meeting Log](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Meeting-log)
-
-## Stand-up
-* [Week 8: record and outcomes](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Week-8:-record-and-outcomes)
-* [Week 10: record and outcomes]
 
 ## Research & requirements
  
@@ -31,6 +26,7 @@
     * [Yiting Liu](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Yiting-Liu)
     * [Yuanbo Zheng](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Yuanbo-Zheng)
     * [Aditya Samuel Hadinata](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Aditya-Samuel-Hadinata)
+
  
 ## Initial prototype
 * [Initial prototype](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Initial-prototype)
@@ -43,14 +39,25 @@
 * [Evaluation_data 1]
 * [Evaluation_analyse 1 & refine 1]
 
+
 ## Poster & Promotional material
 * [Poster]
 * [Promotional material]
 
+
 ## Final prototype
 * [Final prototype]
+
 
 ## Evaluation 2
 * [protocal 2]
 * [evaluation_data 2]
 * [evaluation_analyse 2 & refine 2]
+
+
+## [Meeting Log](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Meeting-log)
+
+
+## Stand-up
+* [Week 8: record and outcomes](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Week-8:-record-and-outcomes)
+* [Week 10: record and outcomes]
