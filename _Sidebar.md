@@ -19,7 +19,7 @@
 
 ## Research & requirements
  
-* Reserch (on going)
+* Research (on going)
     * [Academic studies](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Academic-studies)
     * [Exist sollutions](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Exist-sollutions)
     * [Examples of the evidence](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Digital-ethnography)    
