@@ -1,1 +1,36 @@
-Meeting log
+We create a plan for the whole project on the Miro [https://miro.com/app/board/o9J_lz-IVCI=/](https://miro.com/app/board/o9J_lz-IVCI=/).
+
+## Week 5
+
+Date :  29 Aug            Platform: Zoom
+
+### Items Discussed/ Work On:
+
+1. Build a team, sign the team charter,  introduce team member's strength
+
+2. Analysis the donmain,  problem space, brief of Assessment B, assign everyone's work
+
+3. Discuss the division of work
+
+### Plan To Be Completed By next week:
+
+1. Finish the Assessment B
+
+## Week 6
+
+Date :  3 Sep           Platform: Zoom & Mirror & GitHub
+
+### Items Discussed/ Work On:
+
+1. Discuss and refine the Assessment B - domain research
+
+2. Discuss the brief of assessment C, division of work and plan
+
+3. Discuss how to using GitHub
+
+### Plan To Be Completed By next week:
+
+1. submit the Assessment B
+
+2. build the structure of our project on Github and start our work on research/find requirement
+
