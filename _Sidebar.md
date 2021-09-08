@@ -34,7 +34,7 @@
     * [Aditya Samuel Hadinata](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Aditya-Samuel-Hadinata)
  
 ## Initial prototype
-* [story board]
+* [story board](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Story-board)
 * [wireframe](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Wireframe)
 * [Initial prototype](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Initial-prototype)
 
