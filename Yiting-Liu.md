@@ -25,3 +25,5 @@ we propose a smartphone-based self-rescue system, also referred to as RescueMe, 
 ### What should be included in the help information
 The date, name, gender, group, number of people, health status，contact information, emergency contact，Disaster type， hazard level, needs of the person who needs help… shall be provided.
 https://reliefweb.int/sites/reliefweb.int/files/resources/753BA3EC98D0AE21852576A40078B90C-PAHO_CommGuide_ResponseTeams_dec09.pdf (p53,55)
+### The role of media
+https://reliefweb.int/sites/reliefweb.int/files/resources/753BA3EC98D0AE21852576A40078B90C-PAHO_CommGuide_ResponseTeams_dec09.pdf (part4)
