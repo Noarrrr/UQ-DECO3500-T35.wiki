@@ -12,7 +12,7 @@
 
 ## Meeting Log
 
-* 2021-09-02[2021-09-02]
+* Week 6[Week-6]
 
 ## Stand-up
 * [Week 8: record and outcomes](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Week-8:-record-and-outcomes)
