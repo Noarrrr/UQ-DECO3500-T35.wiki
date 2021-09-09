@@ -38,6 +38,6 @@ A disaster response process can be divided in several phases, before, emergent, 
 
 **Identity authentication.** The user account connects with another credit system, help people to tell the authenticity of the information. Combined with the map app. Geo-location is very important for rescue, it also can match the requirement and support automatically. 
 
-**Social medias are good platforms.** Combined the rescue system with popular social medias will expand it's function.
+**Social medias are useful supporter.** Combined the rescue system with popular social medias will expand it's function.
 
 **Easy to search.** Provide reasonable and concise sorting methods. Make the users easy to find what they want. 
