@@ -52,3 +52,7 @@ https://training.fema.gov/emiweb/downloads/is7complete.pdf
 https://ourworldindata.org/natural-disasters#number-of-deaths-from-natural-disasters
 
 ![Data of natural disaster](https://github.com/Noarrrr/UQ-DECO3500-T35/blob/pic_research/04natural%20disasters.png?raw=true)
+
+### Phases Of disaster
+
+### Eight Stages of disaster
