@@ -1,5 +1,3 @@
-Focus:
-
 ### 1 Domain
 
 Disaster response.
