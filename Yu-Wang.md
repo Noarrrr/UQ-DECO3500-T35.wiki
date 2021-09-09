@@ -39,5 +39,6 @@ https://training.fema.gov/emiweb/downloads/is7complete.pdf
 
 ![US framework](https://github.com/Noarrrr/UQ-DECO3500-T35/blob/pic_research/03USA%20framework.jpg?raw=true)
 
-
+### Data of natural disaster
+https://ourworldindata.org/natural-disasters#number-of-deaths-from-natural-disasters
 
