@@ -34,16 +34,13 @@ of a research project in Australia that aimed to present near real-time bushfire
 ## Other Evidence
 
 ### Best people search finder services and engines 2021**
-
 https://www.techradar.com/best/best-people-search-finder-services-and-engines
 
 ### Au. Government -- Community Safety
-
 https://www.ga.gov.au/scientific-topics/community-safety/bushfire
 
 
 ### US FEMA: A CITIZEN’S GUIDE TO DISASTER ASSISTANCE**
-
 https://training.fema.gov/emiweb/downloads/is7complete.pdf
 
 ![US framework](https://github.com/Noarrrr/UQ-DECO3500-T35/blob/pic_research/03USA%20framework.jpg?raw=true)
@@ -54,5 +51,7 @@ https://ourworldindata.org/natural-disasters#number-of-deaths-from-natural-disas
 ![Data of natural disaster](https://github.com/Noarrrr/UQ-DECO3500-T35/blob/pic_research/04natural%20disasters.png?raw=true)
 
 ### Phases Of disaster
+![Phases Of Disaster](https://github.com/Noarrrr/UQ-DECO3500-T35/blob/pic_research/06PhasesOfDisaster.jpg)
 
 ### Eight Stages of disaster
+![eightStages of disaster](https://github.com/Noarrrr/UQ-DECO3500-T35/blob/pic_research/07eightStages.jpg)
