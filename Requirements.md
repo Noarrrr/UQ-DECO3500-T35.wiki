@@ -2,9 +2,14 @@ Focus:
 
 ### 1 Domain
 
-### 2 Problem space
+Disaster response.
+
+### 2 Problem space & design oppotunity
+There is always a gap between victims ask for help from the governments, organizations and other volunteers provide support. With the development of information technology, there is a chance to improve this problem, with social and mobile devices and software.
 
 ### 3 Potential User
+
+Anyone in a disaster
 
 ### 4 Form
 
