@@ -23,10 +23,15 @@ Google, a top innovator in the Internet era, has a world-wide project for crisis
 ![google person finder](https://github.com/Noarrrr/UQ-DECO3500-T35/blob/pic_research/02GooglePersonFinder.jpg?raw=true)
 
 ### MyFireWatch
+
 https://myfirewatch.landgate.wa.gov.au/
 
+such as the location of bushfires in Australia — being made
+more accessible to communities vulnerable to such risks. This paper reports on the findings
+of a research project in Australia that aimed to present near real-time bushfire information
+in an interface that community-based users found intuitive and easy to use.
 
-
+![MyFireWatch](https://github.com/Noarrrr/UQ-DECO3500-T35/blob/pic_research/05MyFireWatch.jpg)
 
 ## Other Evidence
 
