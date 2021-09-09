@@ -30,3 +30,11 @@ A disaster response process can be divided in several phases, before, emergent, 
 **Mobile**: used in the mobile phone, locate the pisitions
 
 **Social**: post the info to public, people help each other
+
+**Easy and quick to download, install and use.** This size of the app can’t be too big, make sure it focuses on the main function, make it simple, only has the necessary module.
+
+**Identity authentication.** The user account connects with another credit system, help people to tell the authenticity of the information. Combined with the map app. Geo-location is very important for rescue, it also can match the requirement and support automatically. 
+
+**Issue warning messages before the disaster.** Based on the data analysis model and the government news, provide help all the process. Two sources of information. Like social media, most of the information is not from national media, they are self-sourced, which makes the news more quickly be released and include many details. 
+
+**Easy to search.** Provide reasonable and concise sorting methods. Make the users easy to find what they want. 
