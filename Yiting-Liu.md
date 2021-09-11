@@ -33,3 +33,5 @@ https://reliefweb.int/sites/reliefweb.int/files/resources/753BA3EC98D0AE21852576
 https://reliefweb.int/sites/reliefweb.int/files/resources/753BA3EC98D0AE21852576A40078B90C-PAHO_CommGuide_ResponseTeams_dec09.pdf (part)
 ### Classify and retrieve social media information （like Twitter）
 https://doi-org.ezproxy.library.uq.edu.au/10.1145/3347146.3359097
+### Pictures are good for the rescue. (Consider whether to add photo upload function)
+https://doi-org.ezproxy.library.uq.edu.au/10.1145/3331146
