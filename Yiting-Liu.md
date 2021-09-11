@@ -20,6 +20,10 @@ https://mds.marshall.edu/cgi/viewcontent.cgi?article=2181&context=etd
 > “In this paper,
 we propose a smartphone-based self-rescue system, also referred to as RescueMe, to assist the operations of disaster rescue and relief. The basic idea of RescueMe is that a set of smartphones carried by survivors trapped or buried under the collapsed infrastructure forms into a one-hop network and sends out distress signals in an energy-efficient manner to nearby rescue crews to assist rescue operations. We evaluate the proposed approach through extensive simulation experiments and compare its performance with the existing scheme TeamPhone. The simulation results show that the proposed approach can significantly reduce the schedule vacancy of broadcasting distress signals and improve the discovery probability with very little sacrifice of network lifetime, and indicate a potentially viable approach to expedite disaster rescue and relief operations. ”
 
+### Stream Geo-location Data Processing for Detecting Rescuers in a Large-scale Disaster
+https://doi-org.ezproxy.library.uq.edu.au/10.1145/3152465.3154400
+> In a large-scale disaster, it is important for rescue workers to quickly grasp the disaster situation that changes from moment to moment on rescue activities in the field. In this study, we focused on large-scale stream geo-location data sequentially collected by moving sensors such as smartphones. Then we developed a technology which can send a notice to external systems in real-time when the distance between the two streams data becomes closer. In a scenario of Tokyo Inland Earthquake, we assumed one million stream data items must be processed in 5 minutes and our evaluation showed that our proposed method can achieve it.
+
 ## About the prototype 
 
 ### What should be included in the help information
