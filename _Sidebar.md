@@ -13,7 +13,7 @@
 
 ## Research & requirements
  
-* Research (on going)
+* [Research](Research)
     * [Academic studies](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Academic-studies)
     * [Exist sollutions](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Exist-sollutions)
     * [Examples of the evidence](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Examples-of-the-evidence)    
