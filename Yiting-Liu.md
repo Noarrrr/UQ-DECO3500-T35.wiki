@@ -33,8 +33,10 @@ The system operates using asynchronously connected autonomous nodes and gathers 
 
 ### What should be included in the help information
 The date, name, gender, group, number of people, health status，contact information, emergency contact，Disaster type， hazard level, needs of the person who needs help… shall be provided.
-* Analysis of Rescue Request Tweets in the 2018 Japan Floods
+* Analysis of Rescue Request Tweets in the 2018 Japan Floods （The kind of information that should be included and the need for the map part of the prototype）
 https://doi-org.ezproxy.library.uq.edu.au/10.1145/3355402.3355408
+> “In this paper, we analyzed the contents and trends of the tweets with rescue request hashtags posted during and after the 2018 Japan
+Floods. The number of tweets with a rescue request was larger than that during the 2017 Northern Kyushu Floods. The text of the tweets with rescue requests included area names, landmark names, or street numbers, which could prove to be useful when specifying the place where the rescue was needed. To efficiently and quickly utilize the rescue request tweets and respond with actual rescue activities, it would be useful to have a system, which can display the rescue requests on an online map based on the provided location information.” 
 * https://reliefweb.int/sites/reliefweb.int/files/resources/753BA3EC98D0AE21852576A40078B90C-PAHO_CommGuide_ResponseTeams_dec09.pdf (p53,55)
 
 ### The role of media
