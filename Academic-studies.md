@@ -12,10 +12,11 @@
 * Lack of precaution of natural disasters will cause a series of fatality and property damage eventually, we need a warming system to mention all the people the information of natural disasters coming over so that we could avoid the majority damage from them.
 
 * ## Why our application with regarding to downloading, installation and use aspects should be simple and quick?
-### Study3:System and methods for real-time escape route planning for fire fighting and natural disasters
-> System and methods for real-time escape route planning for fire fighting and natural disasters. (2018).
->> _"A forest fire real-time escape route planning system may include a processor that receives real-time Geographical Information System data. The system may include a firefighter endurance and route-planning model for determining, based on data received by the processor, one or more firefighter evacuation routes to one or more safe areas. The model may determine a rating for each evacuation route based on a degree of risk. The model may predict a rate of fire progression based on fire fuel proximate the fire. They system may include a transmitting device for communicating the one or more firefighter evacuation routes along with the rating for each evacuation route to a mobile device. The mobile device may be configured to display the one or more firefighter evacuation routes overlaid on a map depicting a current location of a firefighter relative to the fire."_
+### Study3:
 ### Study4:
 * ## Why map system is a significant function in our application?
-### Study5:
+### Study5:System and methods for real-time escape route planning for fire fighting and natural disasters
+> System and methods for real-time escape route planning for fire fighting and natural disasters. (2018).
+>> _"A forest fire real-time escape route planning system may include a processor that receives real-time Geographical Information System data. The system may include a firefighter endurance and route-planning model for determining, based on data received by the processor, one or more firefighter evacuation routes to one or more safe areas. The model may determine a rating for each evacuation route based on a degree of risk. The model may predict a rate of fire progression based on fire fuel proximate the fire. They system may include a transmitting device for communicating the one or more firefighter evacuation routes along with the rating for each evacuation route to a mobile device. The mobile device may be configured to display the one or more firefighter evacuation routes overlaid on a map depicting a current location of a firefighter relative to the fire."_
+* Map can track the victims' location and provide their information, this is good for both victims to escape from the natural disasters happened area and let other people to get their location information and rescue the victims.
 ### Study6:
