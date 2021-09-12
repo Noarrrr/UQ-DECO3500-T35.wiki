@@ -12,8 +12,12 @@
 * **Lack of precaution of natural disasters will cause a series of fatality and property damage eventually, we need a warming system to mention all the people the information of natural disasters coming over so that we could avoid the majority damage from them.**
 
 * ## Why our application with regarding to downloading, installation and use aspects should be simple and quick?
-### Study3:
-### Study4:
+### Study3: Identifying aid items of survival kit for natural disasters
+> Shtob, D. A. (2019). Remembering the Future: Natural Disaster, Place, and Symbolic Survival. Rural Sociology, 84(1), 123–147.
+> https://doi.org/10.1111/ruso.12224
+>> _"The Pacific Northwest coast of the United States is currently facing the threat of an earthquake and tsunami some experts predict will be the worst natural disaster in North American history. This region also must contend with predicted effects of climate change. Applying the sociological traditions of memory, silence, and place to the natural hazard context, I qualitatively explore how local residents collectively envision future disasters and their associated risks. Responsive narratives are developed from an array of local meanings and identities drawn from place. They tend to partially displace narratives that visualize disasters as disruptive agents of danger, mnemonically replacing them with symbols of survival, continuity, and community agency. Overall, I find that this collective displacement manifests in event‐ and place‐specific ways and partially silences disturbing aspects of potential disaster. These findings demonstrate the promise of analyzing the idiosyncratic ways that future environmental disaster is perceived and experienced. Because risk perception has been identified as a contributor to community resilience and capacity, these findings emphasize the need for local, place‐based approaches to disaster planning, particularly in small communities with resource‐extractive histories."_
+* **With the time goes by, the victims will more difficult to rescue, so time was a big influencer to rescue the victims. This is also the reason why our application should be simple and quick to use and download, we reduce the time of these operations then we could greatly increase the possibility of survival.**
+### Study4: 
 * ## Why map system is a significant function in our application?
 ### Study5: System and methods for real-time escape route planning for fire fighting and natural disasters
 > System and methods for real-time escape route planning for fire fighting and natural disasters. (2018).
