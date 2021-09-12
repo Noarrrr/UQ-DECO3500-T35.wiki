@@ -1,4 +1,4 @@
-* ## Why a prewarning system (warning message system) is important?
+* ## Why a pre-warning system (warning message system) is important?
 ### Study1: Children and natural disasters
 > Dyregrov, A., Yule, W., & Olff, M. (2018). Children and natural disasters. European Journal of Psychotraumatology, 9(Suppl 2), 1500823–3. 
 > https://doi.org/10.1080/20008198.2018.1500823
