@@ -41,6 +41,7 @@ Floods. The number of tweets with a rescue request was larger than that during t
 
 ### The role of media
 https://reliefweb.int/sites/reliefweb.int/files/resources/753BA3EC98D0AE21852576A40078B90C-PAHO_CommGuide_ResponseTeams_dec09.pdf (part)
+> "When a disaster strikes, the media perform a social function by providing prompt, first-hand coverage of the situation. Having an alliance with media outlets makes it easier to engage them in time of disasters and emergencies. During this time they serve as a critical partner to facilitate the transmission of messages that can generate humanitarian assistance, inform public behavior, and contribute to improving the quality of life in these circumstances."
 
 ### Classify and retrieve information （social media like Twitter）
 https://doi-org.ezproxy.library.uq.edu.au/10.1145/3347146.3359097
