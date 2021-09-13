@@ -54,4 +54,5 @@ Real-time status updates / Data could sync to social media
 **Mobile:** Because nobody knows when are where a disaster will happen, so it should be available for the sufferer/supporter wherever they are, if they have smart devices (PC, tablet, smart phone) and can connect to the network. 
 
 **Social:** this app is created to ask for help and provide help among people, it should be social in nature.
+
 ![storyboard](https://github.com/Noarrrr/UQ-DECO3500-T35/blob/pic_research/10storyboard.jpg)
