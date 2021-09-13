@@ -38,7 +38,7 @@ A disaster response process can be divided in several phases, before, emergent, 
 
 **Easy to search.** Provide reasonable and concise sorting methods. Make the users easy to find what they want. 
 
-###Design concept
+### 8 Design concept
 
 Our idea is to create an app (various forms) to let people help each other in a disaster.
 
