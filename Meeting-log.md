@@ -51,5 +51,21 @@ Date :  8 Sep          Platform: Guilded
 
 1. Discuss the draft of prototype in team
 
-2. prepare the stand-up
+2. prepare the for the stand-up
+
+## Week 8
+
+Date :  12 Sep          Platform: Zoom
+
+**Items Discussed/ Work On:**
+
+1. discuss the draft of prototype
+
+2. make sure each one's role in the stand-up
+
+3. make the protocol for evaluation
+
+**Tasks To Be Completed By next week:**
+
+1. Evaluation and data analysing
 
