@@ -41,7 +41,7 @@ A disaster response process can be divided in several phases, before, emergent, 
 
 Our idea is to create an app (various forms) to let people help each other in a disaster.
 
-**The main function includes: **
+**The main function includes**
 
 Release rescue information / Query rescue information
 
