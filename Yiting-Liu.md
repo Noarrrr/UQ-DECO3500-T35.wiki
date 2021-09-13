@@ -45,3 +45,5 @@ https://reliefweb.int/sites/reliefweb.int/files/resources/753BA3EC98D0AE21852576
 https://doi-org.ezproxy.library.uq.edu.au/10.1145/3347146.3359097
 ### Pictures are good for the rescue. (Consider whether to add photo upload function)
 https://doi-org.ezproxy.library.uq.edu.au/10.1145/3331146
+> “disaster photos are preprocessed and analyzed
+in real time, and more specific visuals are immensely helpful for conducting emergency response and rescue.”
