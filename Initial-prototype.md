@@ -20,6 +20,9 @@ We are looking for a common model
 
    Social: post the info to public, people help each other
 
+5. Inspire by research
+https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Research#prototype-design
+
 ![LowFidPro1](https://merituschina2021-1258737610.cos.ap-beijing.myqcloud.com/Lowfiproimpro5.png)
 ![LowFidPro2](https://merituschina2021-1258737610.cos.ap-beijing.myqcloud.com/Lowfiproimpro7.png)
 
