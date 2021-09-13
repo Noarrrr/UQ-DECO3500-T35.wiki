@@ -63,7 +63,9 @@ Date :  12 Sep          Platform: Zoom
 
 2. make sure each one's role in the stand-up
 
-3. make the protocol for evaluation
+3. finish the storyboard
+
+4. make the protocol for evaluation
 
 **Tasks To Be Completed By next week:**
 
