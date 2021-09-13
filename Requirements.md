@@ -55,4 +55,4 @@ Real-time status updates / Data could sync to social media
 
 **Social:** this app is created to ask for help and provide help among people, it should be social in nature.
 
-![storyboard](https://github.com/Noarrrr/UQ-DECO3500-T35/blob/pic_research/10storyboard.jpg)
+![storyboard](https://github.com/Noarrrr/UQ-DECO3500-T35/blob/pic_research/08storyboard.jpg)
