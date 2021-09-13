@@ -40,9 +40,12 @@ Floods. The number of tweets with a rescue request was larger than that during t
 * https://reliefweb.int/sites/reliefweb.int/files/resources/753BA3EC98D0AE21852576A40078B90C-PAHO_CommGuide_ResponseTeams_dec09.pdf (p53,55)
 
 ### The role of media
-https://reliefweb.int/sites/reliefweb.int/files/resources/753BA3EC98D0AE21852576A40078B90C-PAHO_CommGuide_ResponseTeams_dec09.pdf (part4)
+https://reliefweb.int/sites/reliefweb.int/files/resources/753BA3EC98D0AE21852576A40078B90C-PAHO_CommGuide_ResponseTeams_dec09.pdf (part)
+
 ### Classify and retrieve social media information （like Twitter）
 https://doi-org.ezproxy.library.uq.edu.au/10.1145/3347146.3359097
+> "Every activity in disaster management demands accurate and up-to-date information to allow a quick, easy, and cost-effective response to reduce the possible loss of lives and properties. It is a challenging and complex task to acquire information from different regions of a disaster-affected area in a timely fashion. The extensive spread and reach of social media and networks such as Twitter allow people to share information in real-time. However, gathering of valuable information requires a series of operations such as (1) processing each tweet for the text classification, (2) possible location determination of people needing help based on tweets, and (3) priority calculations of rescue tasks based on the classification of tweets."
+
 ### Pictures are good for the rescue. (Consider whether to add photo upload function)
 https://doi-org.ezproxy.library.uq.edu.au/10.1145/3331146
 > “Disaster photos are preprocessed and analyzed in real time, and more specific visuals are immensely helpful for conducting emergency response and rescue.”
