@@ -30,10 +30,6 @@ A disaster response process can be divided in several phases, before, emergent, 
 
 ### 7 Features
 
-**Mobile**: it should be mobile, no matter where users are, they can use it; installed in the mobile phone, locate the pisitions.
-
-**Social**: post the info to public to let people help each other
-
 **Easy and quick to download, install and use.** This size of the app can’t be too big, make sure it focuses on the main function, make it simple, only has the necessary module.
 
 **Identity authentication.** The user account connects with another credit system, help people to tell the authenticity of the information. Combined with the map app. Geo-location is very important for rescue, it also can match the requirement and support automatically. 
@@ -41,3 +37,21 @@ A disaster response process can be divided in several phases, before, emergent, 
 **Social medias are useful supporters.** Combined the rescue system with popular social medias will expand it's function.
 
 **Easy to search.** Provide reasonable and concise sorting methods. Make the users easy to find what they want. 
+
+###Design concept
+
+Our idea is to create an app (various forms) to let people help each other in a disaster.
+
+**The main function includes: **
+
+Release rescue information / Query rescue information
+
+Automatic positioning / Automatically Label the events
+
+Real-time status updates / Data could sync to social media
+
+**This app has these features**
+
+**Mobile:** Because nobody knows when are where a disaster will happen, so it should be available for the sufferer/supporter wherever they are, if they have smart devices (PC, tablet, smart phone) and can connect to the network. 
+
+**Social:** this app is created to ask for help and provide help among people, it should be social in nature.
