@@ -49,7 +49,7 @@ Automatic positioning / Automatically Label the events
 
 Real-time status updates / Data could sync to social media
 
-**This app has these features**
+**This app should be**
 
 **Mobile:** Because nobody knows when are where a disaster will happen, so it should be available for the sufferer/supporter wherever they are, if they have smart devices (PC, tablet, smart phone) and can connect to the network. 
 
