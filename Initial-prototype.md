@@ -20,10 +20,10 @@ We are looking for a common model
 
    Social: post the info to public, people help each other
 
-![Low-Fid prototype](https://merituschina2021-1258737610.cos.ap-beijing.myqcloud.com/3500%20Tasks.jpg)
+![LowFidPro1](https://merituschina2021-1258737610.cos.ap-beijing.myqcloud.com/Lowfiproimpro5.png)
+![LowFidPro2](https://merituschina2021-1258737610.cos.ap-beijing.myqcloud.com/Lowfiproimpro7.png)
 
-Some improvements
+Some improvements - 
 
-![LowFidpro1](https://merituschina2021-1258737610.cos.ap-beijing.myqcloud.com/Lowfidpro.jpeg)
-![LowFidPro2](https://merituschina2021-1258737610.cos.ap-beijing.myqcloud.com/Lowfidpro2.jpeg)
+![LowFidProimprovement](https://merituschina2021-1258737610.cos.ap-beijing.myqcloud.com/Lowfiproimpro2.png)
 
