@@ -30,9 +30,9 @@ A disaster response process can be divided in several phases, before, emergent, 
 
 ### 7 Features
 
-**Mobile**: used in the mobile phone, locate the pisitions
+**Mobile**: it should be mobile, no matter where users are, they can use it; installed in the mobile phone, locate the pisitions.
 
-**Social**: post the info to public, people help each other
+**Social**: post the info to public to let people help each other
 
 **Easy and quick to download, install and use.** This size of the app can’t be too big, make sure it focuses on the main function, make it simple, only has the necessary module.
 
