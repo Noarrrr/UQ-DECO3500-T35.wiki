@@ -1,19 +1,18 @@
-### 1 Domain
+### 1 Domain & Problem space & design oppotunity
 
 Disaster response.
 
-### 2 Problem space & design oppotunity
 There is always a gap between victims ask for help from the governments, organizations and other volunteers provide support. With the development of information technology, there is a chance to improve this problem, with social and mobile devices and software.
 
-### 3 Potential User
+### 2 Potential User
 
 Anyone in a disaster
 
-### 4 Form
+### 3 Form
 
 The potential solutions can be an app, a website or a mini program enbeded in weChat. In the real world all the forms are needed. In our project we choose to make **an app**.
 
-### 5 Context
+### 4 Context
 
 Disaster category
 https://ourworldindata.org/natural-disasters#number-of-deaths-from-natural-disasters
@@ -24,11 +23,11 @@ social reason: Nuclear leak, terrorist attack
 
 We are looking for **a common model**
 
-### 6 Time range
+### 5 Time range
 
 A disaster response process can be divided in several phases, before, emergent, less emergent, long term support. We focus on **emergent, less emergent stages**.
 
-### 7 Features
+### 6 Features
 
 **Easy and quick to download, install and use.** This size of the app can’t be too big, make sure it focuses on the main function, make it simple, only has the necessary module.
 
@@ -38,7 +37,7 @@ A disaster response process can be divided in several phases, before, emergent, 
 
 **Easy to search.** Provide reasonable and concise sorting methods. Make the users easy to find what they want. 
 
-### 8 Design concept
+### 7 Design concept
 
 Our idea is to create an app (various forms) to let people help each other in a disaster.
 
