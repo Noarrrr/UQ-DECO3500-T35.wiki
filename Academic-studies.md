@@ -52,7 +52,7 @@
 > https://doi.org/10.22381/GHIR10220186
 >> _"Following recent research on the production and proliferation of fake social media news, we have identified and provided empirical evidence on how users validate the information they encounter on digital content platforms. Using data from Morning Consult, Pew Research Center, Reuters Institute, Statista, and Visme, we performed analyses and made estimates regarding percentage of U.S. adults who say completely made-up news has caused confusion about basic facts of current events, proportion who say they were exposed to completely made-up news in the past week, and share who say their media reports the news accurately."_
 
-* ** Currently, lots of social platforms are the factory of artifices, they spread the fake and hyped information to attract the attention of other users. Therefore, to avoid people creating a fake help signal and disrupt people getting the right information, a credit/authenticity system is necessary to set up for helping people to identify the reliability of the information **
+* **Currently, lots of social platforms are the factory of artifices, they spread the fake and hyped information to attract the attention of other users. Therefore, to avoid people creating a fake help signal and disrupt people getting the right information, a credit/authenticity system is necessary to set up for helping people to identify the reliability of the information.** 
 ### Study2: 
 >
 >
