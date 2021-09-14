@@ -39,7 +39,7 @@ A disaster response process can be divided in several phases, before, emergent, 
 
 ### 7 Design concept
 
-Our idea is to create an app (it can has various forms) to let people help each other during a disaster.
+Our idea is to create an app (it can have various forms) to let people help each other during a disaster.
 
 **The main function includes**
 
