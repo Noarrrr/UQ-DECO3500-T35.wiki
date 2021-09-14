@@ -39,20 +39,20 @@ A disaster response process can be divided in several phases, before, emergent, 
 
 ### 7 Design concept
 
-Our idea is to create an app (various forms) to let people help each other in a disaster.
+Our idea is to create an app (it can has various forms) to let people help each other during a disaster.
 
 **The main function includes**
 
 Release rescue information / Query rescue information
 
-Automatic positioning / Automatically Label the events
+Automatic positioning / Automatically label the event
 
-Real-time status updates / Data could sync to social media
+Real-time status updates / Data sync to social media
 
 **This app should be**
 
-**Mobile:** Because nobody knows when are where a disaster will happen, so it should be available for the sufferer/supporter wherever they are, if they have smart devices (PC, tablet, smart phone) and can connect to the network. 
+**Mobile**: Because nobody knows when and where a disaster will happen, so it should be available for the sufferer/supporter wherever they are, if they have smart devices (PC, tablet, smart phone) and can connect to the network. 
 
-**Social:** this app is created to ask for help and provide help among people, it should be social in nature.
+**Social**: this app is created to ask for help and provide help among people, so in nature it’s a social appliance.
 
 ![storyboard](https://github.com/Noarrrr/UQ-DECO3500-T35/blob/pic_research/08storyboard.jpg)
