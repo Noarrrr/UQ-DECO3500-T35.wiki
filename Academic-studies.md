@@ -45,3 +45,15 @@
 > https://doi.org/10.1007/s10796-018-9833-z
 >> _"Natural disasters, as well as human-made disasters, can have a deep impact on wide geographic areas, and emergency responders can benefit from the early estimation of emergency consequences. This work presents CrisMap, a Big Data crisis mapping system capable of quickly collecting and analyzing social media data. CrisMap extracts potential crisis-related actionable information from tweets by adopting a classification technique based on word embeddings and by exploiting a combination of readily-available semantic annotators to geoparse tweets. The enriched tweets are then visualized in customizable, Web-based dashboards, also leveraging ad-hoc quantitative visualizations like choropleth maps. The maps produced by our system help to estimate the impact of the emergency in its early phases, to identify areas that have been severely struck, and to acquire a greater situational awareness. We extensively benchmark the performance of our system on two Italian natural disasters by validating our maps against authoritative data. Finally, we perform a qualitative case-study on a recent devastating earthquake occurred in Central Italy."_
 * **A map system can get lots of information regarding with both natural disasters and human-made disasters. Map system have a great effectiveness on getting information about the victims and accident places.**
+
+* ## Why authenticity of people's information is important in our application?
+### Study1: HOW USERS VALIDATE THE INFORMATION THEY ENCOUNTER ON DIGITAL CONTENT PLATFORMS: THE PRODUCTION AND PROLIFERATION OF FAKE SOCIAL MEDIA NEWS, THE LIKELIHOOD OF CONSUMER EXPOSURE, AND ONLINE DECEPTIONS
+>Fielden, A., Grupač, M., & Adamko, P. (2018). HOW USERS VALIDATE THE INFORMATION THEY ENCOUNTER ON DIGITAL CONTENT PLATFORMS: THE PRODUCTION AND PROLIFERATION OF FAKE SOCIAL MEDIA NEWS, THE LIKELIHOOD OF CONSUMER EXPOSURE, AND ONLINE DECEPTIONS. Geopolitics, History, and International Relations, 10(2), 51–57.
+> https://doi.org/10.22381/GHIR10220186
+>> _"Following recent research on the production and proliferation of fake social media news, we have identified and provided empirical evidence on how users validate the information they encounter on digital content platforms. Using data from Morning Consult, Pew Research Center, Reuters Institute, Statista, and Visme, we performed analyses and made estimates regarding percentage of U.S. adults who say completely made-up news has caused confusion about basic facts of current events, proportion who say they were exposed to completely made-up news in the past week, and share who say their media reports the news accurately."_
+
+* ** Currently, lots of social platforms are the factory of artifices, they spread the fake and hyped information to attract the attention of other users. Therefore, to avoid people creating a fake help signal and disrupt people getting the right information, a credit/authenticity system is necessary to set up for helping people to identify the reliability of the information **
+### Study2: 
+>
+>
+>> _""_
