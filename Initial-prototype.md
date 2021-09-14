@@ -65,7 +65,6 @@ Some improvements -
 * Adding the feature real-time chatting.
 * Checking recent messages.
 
-<a href="https://ibb.co/B3nxcqH"><img src="https://i.ibb.co/kBmf5QV/main.png" alt="main" border="0"></a><br>
+<a href="https://ibb.co/18g3LWk"><img src="https://i.ibb.co/WghQ6JL/main.png" alt="main" border="0"></a><br>
 
-
-<a href="https://ibb.co/GdmvvwB"><img src="https://i.ibb.co/TwyBBXp/request.png" alt="request" border="0">
+<a href="https://ibb.co/GdmvvwB"><img src="https://i.ibb.co/TwyBBXp/request.png" alt="request" border="0"></a>
