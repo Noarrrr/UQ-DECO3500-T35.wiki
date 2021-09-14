@@ -65,5 +65,6 @@ Some improvements -
 * Adding the feature real-time chatting.
 * Checking recent messages.
 
-![LowFidProimprovement](https://merituschina2021-1258737610.cos.ap-beijing.myqcloud.com/Lowfiproimpro2.png)
+<a href="https://ibb.co/D7m7Jpf"><img src="https://i.ibb.co/FBcBrV4/main-function.png" alt="main-function" border="0"></a><br>
+
 
