@@ -53,7 +53,8 @@
 >> _"Following recent research on the production and proliferation of fake social media news, we have identified and provided empirical evidence on how users validate the information they encounter on digital content platforms. Using data from Morning Consult, Pew Research Center, Reuters Institute, Statista, and Visme, we performed analyses and made estimates regarding percentage of U.S. adults who say completely made-up news has caused confusion about basic facts of current events, proportion who say they were exposed to completely made-up news in the past week, and share who say their media reports the news accurately."_
 
 * **Currently, lots of social platforms are the factory of artifices, they spread the fake and hyped information to attract the attention of other users. Therefore, to avoid people creating a fake help signal and disrupt people getting the right information, a credit/authenticity system is necessary to set up for helping people to identify the reliability of the information.** 
-### Study2: 
->
->
->> _""_
+### Study2: Use of internet information services logging to collect user information in an asynchronous manner
+> BURBANK, J. R., & ALLA, M. R. (2021). Methods and apparatus to collect distributed user information for media impressions.
+>> _"METHODS AND APPARATUS TO COLLECT DISTRIBUTED USER INFORMATION FOR MEDIA IMPRESSIONS An apparatus (800) comprises: a communication interface circuit (820) to: send an encrypted identifier to a corresponding database proprietor via a network (826) communication from a server of an audience measurement entity, the encrypted identifier identifying at least one of a device or a user of the device; and receive user information corresponding to the encrypted identifier from the corresponding database proprietor. The apparatus (800) also comprises a processor (812) to associate the user information with at least one of a search term collected at the device or a media impression logged for media accessed via the device. "_
+
+* ** Not only for identifying the authenticity of users, but also this is a function for us to collect the users' personal information. Even if our application will greatly increase the survival chance of victims, Natural disaster still will inevitably take lives. Therefore, we need the information on the deceased to inform their relatives, this is a necessary process for the bereaved family. **
