@@ -56,15 +56,22 @@ This page can be used to update some information like addresses and contact numb
 7.1 Updating addresses by entering then submit with the button.
 7.2 Updating contact addresses by entering then submit with the button.
 
-Some improvements - 
-1. Homepage
-* Broadcasting news will cover a wider range. Show different news according to the selected locations on the map.
-* News will be shown with a drag box instead of one single page.
-
-2. *Chatting pages and messages boxes - 
-* Adding the feature real-time chatting.
-* Checking recent messages.
+Final Low-fidelity prototype - 
 
 <a href="https://ibb.co/Bs8SVVp"><img src="https://i.ibb.co/ysLbnn9/main.png" alt="main" border="0"></a><br>
+The concept design is very similar to the previous one. The interface of app screens are implemented clear with detailed functionalities. 
+
+1. Homepage
+* Main screen is shown with a map implementation with an overlapping screen of the short details of current disaster happing. These disasters are indicated on the map which users can easily check what disasters or emergencies are happing around them.
+
+* If a user touches the particular disaster on the main screen, it will lead to a detailed page of that disaster which shows pictures, user who posted, description and emergency level.
+
+* User can message the person who requested rescue and offering help if the user is available to help. This fulfills the social aspect to help each other in an emergency.
 
 <a href="https://ibb.co/S5DbqHV"><img src="https://i.ibb.co/ydmtLKg/2021-09-14-10-29-07.png" alt="2021-09-14-10-29-07" border="0"></a>
+
+2. Rescue Request Page
+* For the request, there are couple of categories user has to fill out such as current location, image, disaster type, requesting to, text description and emergency level. By putting this detailed description, it is easier for  first responder to recognise about help-seeker's current situation and handle the emergency in a best way possible. Also people around can help the user if it is possible for them to help. 
+
+3. Help Message Page
+* This page represents the recent message of the user's account. This page not only allows users to talk to each other for rescue but also gives some confirmation text from official government police station or fire station which are the first responders.  
