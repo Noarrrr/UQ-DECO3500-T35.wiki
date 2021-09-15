@@ -16,6 +16,15 @@ Based on the above research, we decided to develop a mobile application that foc
 https://doi-org.ezproxy.library.uq.edu.au/10.1145/3167020.3167052
 > “In the recent years, digitalization of disaster management has gained much importance in aspects of response, recovery and mitigation. Often, issues identified in past disaster response and relief efforts include lack of communication, delayed ordering of actions (e.g., evacuations), and low levels of preparedness by authorities during disasters. A rapid response in the event of a disaster requires good situational awareness and fast sharing of that knowledge across the community. We believe that a digital ecosystem based on multimedia computing can address this major challenge in the society. The role of technology in disaster management is to connect, inform and ultimately save the lives of those impacted by disasters. Multimedia analysis must expand to take advantage of this fact to benefit society, in particular, help during disasters. Data driven tools as part of new ecosystem can link resources and need to build an effective platform for use during disasters. To accomplish ecosystem coevolution, creating a collaborative system with crowdsourced data, spatial data, and historical data is essential. EventShop is one such tool used to detect and observe changing real world situations in real-time. Multimedia micro reports are global, powerful, impactful and spontaneous data streams which are obtained from applications like Krumbs, Twitter, Flickr, etc. These micro-reports assist EventShop in building a rescue system that provides rescue responses to victims during disasters. In this paper, we present a framework that uses EventShop and multimedia micro-reports to correspond with victims during one such disaster, the flood.”
 
+
+
+
+### Stream Geo-location Data Processing for Detecting Rescuers in a Large-scale Disaster
+https://doi-org.ezproxy.library.uq.edu.au/10.1145/3152465.3154400
+> “In a large-scale disaster, it is important for rescue workers to quickly grasp the disaster situation that changes from moment to moment on rescue activities in the field. In this study, we focused on large-scale stream geo-location data sequentially collected by moving sensors such as smartphones. Then we developed a technology which can send a notice to external systems in real-time when the distance between the two streams data becomes closer. In a scenario of Tokyo Inland Earthquake, we assumed one million stream data items must be processed in 5 minutes and our evaluation showed that our proposed method can achieve it.”
+
+
+
 ### Smartphone-Based Self Rescue System for Disaster Rescue
 https://mds.marshall.edu/cgi/viewcontent.cgi?article=2181&context=etd
 > “In this paper,
@@ -44,9 +53,7 @@ https://doi-org.ezproxy.library.uq.edu.au/10.1145/1582379.1582511
 
 
 
-### Stream Geo-location Data Processing for Detecting Rescuers in a Large-scale Disaster
-https://doi-org.ezproxy.library.uq.edu.au/10.1145/3152465.3154400
-> “In a large-scale disaster, it is important for rescue workers to quickly grasp the disaster situation that changes from moment to moment on rescue activities in the field. In this study, we focused on large-scale stream geo-location data sequentially collected by moving sensors such as smartphones. Then we developed a technology which can send a notice to external systems in real-time when the distance between the two streams data becomes closer. In a scenario of Tokyo Inland Earthquake, we assumed one million stream data items must be processed in 5 minutes and our evaluation showed that our proposed method can achieve it.”
+
 
 ### Rescue Base Station
 https://doi-org.ezproxy.library.uq.edu.au/10.1145/2674377.2674392
