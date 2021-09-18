@@ -4,10 +4,6 @@ The comments that tutors gave us were focus on the domain and problem space. We 
 
 Our team discuss the feedback of the stand-up, and come up with the ideas next:
 
-1. 
+1. Consider the variety in cultural and cognitive of this problem, show more solid evidence to let audience understand our project, such as why government can’t provide enough rescue in time when the disaster happened? What context people need help from others? What will people do to rescue others and not make themselves in danger?
 
-2.
-
-3.
-
-
+2. This project is not only a tool for first-time rescue. It can also be used in less urgent situation, like providing food, water, clothes, temporary accommodation, etc.
