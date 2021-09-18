@@ -33,7 +33,7 @@
 
 
 ## Evaluation 1
-* [Protocal 1](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Protocal1)
+* [Protocol 1](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Protocal1)
 * [Evaluation_data 1]
 * [Evaluation_analyse 1 & refine 1]
 
