@@ -48,7 +48,7 @@
 
 
 ## Evaluation 2
-* [protocal 2]
+* [protocol 2]
 * [evaluation_data 2]
 * [evaluation_analyse 2 & refine 2]
 
