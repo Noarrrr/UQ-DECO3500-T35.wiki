@@ -50,8 +50,8 @@
 
 ## Evaluation 2
 * [protocol 2]
-* [evaluation_data 2]
-* [evaluation_analyse 2 & refine 2]
+* [workshop]
+* [refine 2]
 
 
 ## [Meeting Log](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Meeting-log)
