@@ -35,7 +35,7 @@
 * [Protocol 1](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Protocol1)
 * [walkthrough]
 * [TAM]
-* [prototype refine 1]
+* [refine 1]
 
 
 ## Poster & Promotional material
@@ -50,7 +50,7 @@
 ## Evaluation 2
 * [protocol 2]
 * [workshop]
-* [prototype refine 2]
+* [refine 2]
 
 
 ## [Meeting Log](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Meeting-log)
