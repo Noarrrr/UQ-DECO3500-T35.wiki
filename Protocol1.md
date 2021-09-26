@@ -8,7 +8,7 @@ The evaluation methods we used include:
 # Evaluation process 
 The evaluation process of the med-fidelity prototype will be carried out according to the protocol in the evaluation approaches. We will explain our improved protocol to users and introduce the evaluation process to ensure that the evaluation of each participant is consistent. The invited testers will give different types of feedback for different evaluation methods. These feedback results will be used for analysis and discussion, but will not be displayed in this prototype. Finally, we will sort out basic conclusions and possible solutions based on the results of the analysis. 
 
-#TAM
+# TAM
 
 ##  Background of TAM 
 The Technology Acceptance Model (TAM) aims to measure the adoption of new technologies based on the attitudes of users(Allen, 2020). Users' attitudes towards new technologies are mainly divided into four categories, namely, perceived usefulness (PU), perceived ease-of-use (PEOU), attitude towards technology (ATT) and intention to use (ITO). Perceived usefulness is a measure of the degree to which users find a particular system useful when working with it. Perceived ease-of-use is a measure of whether users think it is easy for them to use a particular system. Attitude towards technology is a measurement method based on perceived usefulness and perceived ease of use. It mainly detects users' attitudes towards new technologies, that is, whether they accept the technology. Finally, the intention to use is based on all the above directions to measure the possibility of users using this technology in the future. 
