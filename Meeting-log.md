@@ -55,7 +55,7 @@ Date :  8 Sep          Platform: Guilded
 
 ## Week 8
 
-Date :  12 Sep          Platform: Zoom
+Date :  13 Sep          Platform: Zoom
 
 **Items Discussed/ Work On:**
 
@@ -71,3 +71,22 @@ Date :  12 Sep          Platform: Zoom
 
 1. Evaluation and data analysing
 
+## Week 9
+
+Date :  23 Sep          Platform: Zoom
+
+**Items Discussed/ Work On:**
+
+1. collect all the data of walkthrough and TAM
+
+2. discuss the achievements from the evaluation
+
+3. allocate the task of data analysing and refine process
+
+**Tasks To Be Completed By next week:**
+
+1. continue to analise the data
+
+2. refine the design concept and initial prototype
+
+3. prepare the week 10 stand-up
