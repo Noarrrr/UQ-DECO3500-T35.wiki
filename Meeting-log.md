@@ -90,3 +90,26 @@ Date :  23 Sep          Platform: Zoom
 2. refine the design concept and initial prototype
 
 3. prepare the week 10 stand-up
+
+## mid-semester break
+
+Date :  3 Oct          Platform: Zoom
+
+**Items Discussed/ Work On:**
+
+1. update the process of refine
+
+2. prepare the stand-up
+
+**Tasks To Be Completed By next week:**
+
+1. week 10 stand-up
+
+2. discuss the final prototype
+
+3. discuss the second evaluation
+
+4. discuss other works
+
+
+
