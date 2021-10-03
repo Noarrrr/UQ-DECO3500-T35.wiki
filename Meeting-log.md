@@ -91,7 +91,7 @@ Date :  23 Sep          Platform: Zoom
 
 3. prepare the week 10 stand-up
 
-## mid-semester break
+## Week: mid-semester break
 
 Date :  3 Oct          Platform: Zoom
 
