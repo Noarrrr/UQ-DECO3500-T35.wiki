@@ -1,5 +1,5 @@
 
-**We create a plan for the whole project on the Miro [https://miro.com/app/board/o9J_lz-IVCI=/](https://miro.com/app/board/o9J_lz-IVCI=/).**
+**We make a plan for the whole project on the Miro [https://miro.com/app/board/o9J_lz-IVCI=/](https://miro.com/app/board/o9J_lz-IVCI=/).**
 
 ## Week 5
 
