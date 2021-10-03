@@ -1,6 +1,9 @@
 
 **We make a plan for the whole project on the Miro [https://miro.com/app/board/o9J_lz-IVCI=/](https://miro.com/app/board/o9J_lz-IVCI=/).**
 
+![asignment](https://github.com/Noarrrr/UQ-DECO3500-T35/blob/pic_research/plan1.jpg)
+![github](https://github.com/Noarrrr/UQ-DECO3500-T35/blob/pic_research/plan2.jpg)
+
 ## Week 5
 
 Date :  29 Aug            Platform: Zoom
