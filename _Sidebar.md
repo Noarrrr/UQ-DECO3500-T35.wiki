@@ -44,7 +44,6 @@
 
 
 ## Final prototype
-* [Final prototype]
 
 
 ## Evaluation 2
