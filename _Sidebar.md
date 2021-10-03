@@ -48,9 +48,6 @@
 
 
 ## Evaluation 2
-* [protocol 2]
-* [workshop]
-* [refine 2]
 
 
 ## [Meeting Log](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Meeting-log)
