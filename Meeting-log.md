@@ -114,5 +114,21 @@ Date :  3 Oct          Platform: Zoom
 
 4. discuss other works
 
-## Week 11
+## Week 10
+
+Date :  10 Oct          Platform: Zoom
+
+**Items Discussed/ Work On:**
+
+1. final prototype
+
+2. the last evaluation
+
+**Tasks To Be Completed By next week:**
+
+1. By Wed, script of the video, sketch of the poster, structure of all the documents;
+
+2. Main pages of the prototype
+
+3. Evaluation and refine
 
