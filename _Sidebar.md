@@ -17,13 +17,13 @@
     * [Academic studies](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Academic-studies)   
 * [Requirements](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Requirements)
 * Individual study
-    * [YoungSeob Lee](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/YoungSeob-Lee)
-    * [ZhiRan Huang](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/ZhiRan-Huang)
+    * YoungSeob Lee
+    * ZhiRan Huang
     * [Yu Wang](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Yu-Wang)
     * [Keyu Bai](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Keyu-Bai)
     * [Yiting Liu](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Yiting-Liu)
     * [Yuanbo Zheng](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Yuanbo-Zheng)
-    * [Aditya Samuel Hadinata](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Aditya-Samuel-Hadinata)
+    * Aditya Samuel Hadinata
 
  
 ## Initial prototype
