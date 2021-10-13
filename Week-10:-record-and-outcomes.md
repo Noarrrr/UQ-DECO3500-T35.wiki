@@ -8,6 +8,8 @@
 
 ## Outcomes:
 
-1. Starting to develop a website.
+1. Starting to develop a website, simulate most of interactions except for location.
 
-2.
+2. Starting to prepare the second evaluation.
+
+3. Starting to prepare all the materials for the pitch and the final delivery.
