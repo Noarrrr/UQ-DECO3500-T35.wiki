@@ -1,4 +1,4 @@
-##Record:
+## Record:
 
 1. Consider the limited time, the final prototype don't need to build a datebase, simulate the interaction is enough.
 
@@ -6,7 +6,7 @@
 
 3. The location function can be implemented by using leaflet api.
 
-##Outcomes:
+## Outcomes:
 
 1. Starting to develop a website.
 
