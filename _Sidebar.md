@@ -1,8 +1,8 @@
 ## Problem Space
 * [Outline of wiki page](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Outline)
-    * Domain Space
-    * Problem Space
-    * Target User
+* Domain Space
+* Problem Space
+* Target User
 
 
 ## Important document
