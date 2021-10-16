@@ -2,7 +2,7 @@
 The content of this part will focus on the evaluation of me-fidelity prototypes. The mid-fidelity prototypes are improved based on the evaluation results obtained from the low-fidelity prototypes. Therefore, this part of the evaluation is to check whether the prototype of the improved application conforms to the concept of human-computer interaction. In this evaluation, we invited 13 out of class anonymous testers. These experts can use the principle of interaction to better help us find the good and bad qualities of the design and determine whether it has problems. 
 The evaluation methods we used include: 
 * Technology Acceptance Model (TAM) 
-* Cognitive Walkthough
+* Cognitive Walkthrough
 
 
 # Evaluation process 
