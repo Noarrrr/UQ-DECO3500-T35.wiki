@@ -9,16 +9,10 @@
 * Target User （need update and merge)
 * [Academic studies](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Academic-studies)   
 * [Requirements](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Requirements)
-* Individual study
-    * YoungSeob Lee
-    * ZhiRan Huang
+* Individual study (can be delate)
     * [Yu Wang](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Yu-Wang)
-    * [Keyu Bai](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Keyu-Bai)
-    * [Yiting Liu](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Yiting-Liu)
     * [Yuanbo Zheng](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Yuanbo-Zheng)
-    * Aditya Samuel Hadinata
 
- 
 ## Initial prototype
 * [story board](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Story-board)
 * [Initial prototype](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Initial-prototype)
