@@ -2,6 +2,11 @@
 * Design Process Overview
 
 
+## Poster & Promotional material
+* [Poster]
+* [Promotional material(video(google drive)]
+
+
 ## Problem Space
 * Domain Space（need update and merge)
 * Problem Space （need update and merge)
@@ -27,9 +32,6 @@
 ## Future Work
 *  [Future Work(week 10 pitch, about database and future development)]
 
-## Poster & Promotional material
-* [Poster]
-* [Promotional material(video(google drive)]
 
 
 ## [Meeting Log](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Meeting-log)
