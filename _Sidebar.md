@@ -27,7 +27,7 @@
 
 ## Evaluation
 * [Evaluation methods](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Evaluation-Methods)
-* [Low evalution](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Protocol1)
+* [Low evalution](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Evaluation-1--(Low-Fidelity-Prototype))
 * [High evalution](https://github.com/Noarrrr/UQ-DECO3500-T35/blob/main/Evaluation%202/Think%20Aloud%20%2B%20Design%20Walkthrough.pdf)
 
 ## Future Work
