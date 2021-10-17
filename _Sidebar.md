@@ -1,5 +1,5 @@
 ## Design Process
-* [Design Process Overview]
+* Design Process Overview
 
 
 ## Problem Space
