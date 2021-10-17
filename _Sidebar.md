@@ -1,19 +1,13 @@
-## Problem Space
-* [Outline of wiki page](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Outline)
-* Domain Space
-* Problem Space
-* Target User
-
-
-## Important document
+## Design Process
 * [Design Process Overview]
-* [Other parts of the prototype]
 
 
-## Research & requirements
- 
-* [Research](Research)
-    * [Academic studies](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Academic-studies)   
+
+## Problem Space
+* Domain Space（need update and merge)
+* Problem Space （need update and merge)
+* Target User （need update and merge)
+* [Academic studies](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Academic-studies)   
 * [Requirements](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Requirements)
 * Individual study
     * YoungSeob Lee
