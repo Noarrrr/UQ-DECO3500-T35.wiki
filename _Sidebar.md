@@ -22,7 +22,7 @@
 
 ## Evaluation
 * [Low evalution](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Protocol1)
-* [High evalution](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/high-evalution)
+* [High evalution](https://github.com/Noarrrr/UQ-DECO3500-T35/blob/main/Evaluation%202/Think%20Aloud%20%2B%20Design%20Walkthrough.pdf)
 
 ## Future Work
 *  [Future Work(week 10 pitch, about database and future development)]
