@@ -16,12 +16,11 @@
 * Individual study (can be delate)
     * [Yu Wang](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Yu-Wang)
     * [Yuanbo Zheng](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Yuanbo-Zheng)
-* [Initial prototype](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Initial-prototype)
-
 
 ## Design Alternatives
 * other parts of the prototype
-* [Low prototype](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Story-board)
+* [story board](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Story-board)
+* [Low prototype](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Initial-prototype)
 * [High Prototype]
 * [Final prototype]
 
