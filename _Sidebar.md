@@ -8,7 +8,7 @@
 
 
 ## Problem Space
-* Domain Space（need update and merge)
+* Domain（need update and merge)
 * Problem Space （need update and merge)
 * Target User （need update and merge)
 * [Academic studies](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Academic-studies)   
