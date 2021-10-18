@@ -13,7 +13,7 @@
 * Target User （need update and merge)
 * [Academic studies](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Academic-studies)   
 * [Requirements](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Requirements)
-* Individual study (can be delate)
+* Individual study
     * [Yu Wang](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Yu-Wang)
     * [Yuanbo Zheng](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Yuanbo-Zheng)
 
