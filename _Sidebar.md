@@ -22,7 +22,7 @@
 ## Design Alternatives
 * [Low prototype](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Story-board)
 * [High Prototype]
-* [Final prototype（not sure need or not)]
+* [Final prototype]
 
 
 ## Evaluation
