@@ -20,8 +20,8 @@
 ## Design Alternatives
 * other parts of the prototype
 * [story board](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Story-board)
-* [Low prototype](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Initial-prototype)
-* [High Prototype]
+* [Lo-Fi prototype 1](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Initial-prototype)
+* [Lo-Fi Prototype 2]
 * [Final prototype]
 
 
