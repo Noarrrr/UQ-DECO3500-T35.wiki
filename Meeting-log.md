@@ -132,3 +132,20 @@ Date :  10 Oct          Platform: Zoom
 
 3. Evaluation and refine
 
+## Week 11
+
+Date :  17 Oct          Platform: Zoom
+
+1. Refine final prototype
+
+2. analyse the second test data
+
+3. discuss the pitch
+
+4. discuss the structure of the poster
+
+**Tasks To Be Completed By next week:**
+
+1. finish poster and video by Tue
+
+2. finish the preparing for pitch
