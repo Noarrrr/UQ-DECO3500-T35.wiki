@@ -2,7 +2,6 @@ As for the specific design opportunity, investigating and exploring the potentia
 
 Therefore, it is crucial to target everyone living on this planet. For example, this concept designed application can be one of the default applications on mobile phones. Even though anyone at any time can be the targeted audience for this concept design, it is important and necessary to decide the specific potential audience. These stakeholders came up through the relative articles which shows who are the most requirable users. 
 
-<br>
 
 
 
