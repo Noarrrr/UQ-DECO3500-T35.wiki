@@ -18,7 +18,6 @@
     * [Yuanbo Zheng](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Yuanbo-Zheng)
 
 ## Design Alternatives
-* other parts of the prototype
 * [Storyboard](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Story-board)
 * [Lo-Fi prototype 1](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Initial-prototype)
 * [Lo-Fi Prototype 2]
