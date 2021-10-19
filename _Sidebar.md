@@ -11,9 +11,9 @@
 - [Domain](Domain) 
 - [Problem Space](Problem-Space) 
 - [Target User](Target-User) 
-* [Academic studies](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Academic-studies)   
-* [Requirements](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Requirements)
-* Individual study
+- [Academic studies](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Academic-studies)   
+- [Requirements](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Requirements)
+- Individual study
     * [Yu Wang](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Yu-Wang)
     * [Yuanbo Zheng](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Yuanbo-Zheng)
 
