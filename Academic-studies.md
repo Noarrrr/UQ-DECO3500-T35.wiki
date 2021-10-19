@@ -62,3 +62,8 @@
 
 
 # New study
+## The importance of the a shelter when a natural disaster occurred:
+### Disaster-Related Shelter Surveillance During the Hurricane Harvey Response
+> Schnall, A. H., Hanchey, A., Nakata, N., Wang, A., Jeddy, Z., Alva, H., Tan, C., Boehmer, T., Bayleyegn, T., & Casey-Lockyer, M. (2020). Disaster-Related Shelter Surveillance During the Hurricane Harvey Response - Texas 2017. Disaster Medicine and Public Health Preparedness, 14(1), 49–55.
+> https://doi.org/10.1017/dmp.2019.25
+>> _"Following recent research on the production and proliferation of fake social media news, we have identified and provided empirical evidence on how users validate the information they encounter on digital content platforms. Using data from Morning Consult, Pew Research Center, Reuters Institute, Statista, and Visme, we performed analyses and made estimates regarding percentage of U.S. adults who say completely made-up news has caused confusion about basic facts of current events, proportion who say they were exposed to completely made-up news in the past week, and share who say their media reports the news accurately."_
