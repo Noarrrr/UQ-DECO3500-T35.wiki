@@ -1,5 +1,4 @@
 New version storyboard after the first refine
-
 ![New storyboard](https://raw.githubusercontent.com/Noarrrr/UQ-DECO3500-T35/pic_research/pitch3.jpg)
 
 
