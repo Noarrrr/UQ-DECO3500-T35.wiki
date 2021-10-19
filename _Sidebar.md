@@ -10,7 +10,7 @@
 ## Research Process
 * Domain（need update and merge)
 * Problem Space （need update and merge)
-[Target User](Target-User) 
+- [Target User](Target-User) 
 * [Academic studies](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Academic-studies)   
 * [Requirements](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Requirements)
 * Individual study
