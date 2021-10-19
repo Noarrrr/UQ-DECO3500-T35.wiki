@@ -4,12 +4,12 @@ Therefore, it is crucial to target everyone living on this planet. For example, 
 
 <br>
 
-## Targeted User
+
 
 1. Citizen who lives in disaster-prone areas
-<br>
 
-Places where disasters such as storms, floods, earthquakes, volcanoes, tsunamis, wildfires and landslides happen more than other places will frequently use the application and will be our main targeted audience. These people have more exposure to natural disasters and should need some prevention such as shelter to protect their lives. In Australia extreme heat, flood and cyclones are the most common natural disasters and it will be great if users can find shelter from these disasters to protect themselves. <br>
+
+Places where disasters such as storms, floods, earthquakes, volcanoes, tsunamis, wildfires and landslides happen more than other places will frequently use the application and will be our main targeted audience. These people have more exposure to natural disasters and should need some prevention such as shelter to protect their lives. In Australia extreme heat, flood and cyclones are the most common natural disasters and it will be great if users can find shelter from these disasters to protect themselves. <br><br>
 
 2. Vulnerable Population (age and gender) 
 
