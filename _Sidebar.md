@@ -2,9 +2,9 @@
 * Design Process Overview
 
 
-## Poster & Promotional material
-* [Poster]
-* [Promotional material(video(google drive)]
+## Promotional material
+* [Poster](https://github.com/Noarrrr/UQ-DECO3500-T35/blob/main/Documation/FindShelterPoster.png)
+* [Promotional material](https://www.youtube.com/watch?v=MJpR0shcins)
 
 
 ## Research Process
@@ -17,10 +17,10 @@
     * [Yu Wang](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Yu-Wang)
     * [Yuanbo Zheng](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Yuanbo-Zheng)
 
+
 ## Design Alternatives
 * [Storyboard](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Story-board)
-* [Lo-Fi prototype 1](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Initial-prototype)
-* [Lo-Fi Prototype 2]
+* [Low  prototype 1](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Initial-prototype)
 * [Final prototype]
 
 
