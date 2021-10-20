@@ -21,8 +21,8 @@
 ## Design Alternatives
 * [Storyboard](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Story-board)
 * [Low fibelity prototype](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Initial-prototype)
-* [High prototype](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Initial-prototype)
-* [Function prototype]
+* [High fibelity prototype](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Initial-prototype)
+* [Function prototype](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Function-prototype)
 
 
 ## Evaluation
