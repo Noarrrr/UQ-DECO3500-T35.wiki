@@ -32,13 +32,13 @@
 
 **Coding fidelity evaluation**
 
-    Coding fidelity user testing method
+* Coding fidelity user testing method
 
-    Coding fidelity user testing process
+* Coding fidelity user testing process
 
-    Coding fidelity user testing evaluation
+* Coding fidelity user testing evaluation
 
-    Coding fidelity user testing results
+* Coding fidelity user testing results
     
 
 ## Future Work
