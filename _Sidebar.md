@@ -45,7 +45,7 @@
 
 * [Functional prototype user testing method](https://github.com/Noarrrr/UQ-DECO3500-T35/blob/main/Documation/Coding%20prototype%20user%20testing/Evaluation%202/Functional%20Prototype%20User%20Testing%20Methord.docx)
 
-* [Functional prototype user testing protocol](https://github.com/Noarrrr/UQ-DECO3500-T35/blob/main/Documation/Coding%20prototype%20user%20testing/Evaluation%202/Coding%20Prototype%20User%20Testing%20Process.pdf)
+* [Functional prototype user testing protocol](https://github.com/Noarrrr/UQ-DECO3500-T35/blob/main/Documation/Coding%20prototype%20user%20testing/Evaluation%202/Functional%20Prototype%20User%20Testing%20Protocol.pdf)
 
 * Functional prototype user testing evaluation
 
@@ -69,6 +69,6 @@
 
 **Individual study** 
 
-    * [Yu Wang](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Yu-Wang)
+* [Yu Wang](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Yu-Wang)
 
-    * [Yuanbo Zheng](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Yuanbo-Zheng)
+* [Yuanbo Zheng](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Yuanbo-Zheng)
