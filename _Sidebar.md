@@ -1,28 +1,43 @@
 ## Design Process
-* Design Process Overview
+
+ Design Process
 
 
 ## Promotional material
-* [Poster](https://github.com/Noarrrr/UQ-DECO3500-T35/blob/main/Documation/FindShelterPoster.png)
-* [Promotional material](https://www.youtube.com/watch?v=MJpR0shcins)
+
+ [Poster](https://github.com/Noarrrr/UQ-DECO3500-T35/blob/main/Documation/FindShelterPoster.png)
+
+ [Promotional material](https://www.youtube.com/watch?v=MJpR0shcins)
 
 
 ## Research Process
-- [Domain](Domain) 
-- [Problem Space](Problem-Space) 
-- [Target User](Target-User) 
-- [Academic studies](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Academic-studies)   
-- [Requirements](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Requirements)
-- Individual study
+
+ [Domain](Domain) 
+
+
+ [Problem Space](Problem-Space) 
+
+
+ [Target User](Target-User) 
+
+ [Academic studies](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Academic-studies)   
+
+ [Requirements](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Requirements)
+
+ Individual study
     * [Yu Wang](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Yu-Wang)
     * [Yuanbo Zheng](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Yuanbo-Zheng)
 
 
 ## Design Alternatives
-* [Storyboard](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Story-board)
-* [Low fibelity prototype](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Initial-prototype)
-* [High fibelity prototype](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Initial-prototype)
-* [Function prototype](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Function-prototype)
+
+ [Storyboard](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Story-board)
+
+ [Low fibelity prototype](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Initial-prototype)
+
+ [High fibelity prototype](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Initial-prototype)
+
+ [Function prototype](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Function-prototype)
 
 
 ## Evaluation
@@ -42,7 +57,8 @@
     
 
 ## Future Work
-*  [Future Work(week 10 pitch, about the database and future development)]
+
+  [Future Work(week 10 pitch, about the database and future development)]
 
 
 
