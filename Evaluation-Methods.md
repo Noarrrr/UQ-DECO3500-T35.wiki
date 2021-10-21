@@ -3,7 +3,7 @@ The content of this part is to check whether the prototype of the improved appli
 The evaluation methods we used include: 
 * Technology Acceptance Model (TAM) 
 * Cognitive Walkthrough
-* (Think Aloud)
+
 
 
 # Evaluation process 
