@@ -33,12 +33,11 @@
 
  [Storyboard](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Story-board)
 
- [Low fibelity prototype](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Initial-prototype)
+ [Low fibelity prototype]
 
- [High fibelity prototype](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Initial-prototype)
+ [High fibelity prototype]
 
- [Function prototype](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Function-prototype)
-
+ [Function prototype]
 
 ## Evaluation
 [Evaluation methods](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Evaluation-Methods)
