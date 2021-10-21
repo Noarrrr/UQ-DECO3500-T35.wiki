@@ -39,7 +39,7 @@
 ## Evaluation
 **Low fidelity prototype evaluation**
 
-* [Low fidelity prototype Evaluation methods](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Evaluation-Methods)
+* [Low fidelity prototype Evaluation methods](https://github.com/Noarrrr/UQ-DECO3500-T35/blob/main/Documation/Low%20prototype%20user%20testing/Evaluation1/lo-fi%20methods.pdf)
 
 * [Low fidelity prototype user testing protocol](https://github.com/Noarrrr/UQ-DECO3500-T35/blob/main/Documation/Low%20prototype%20user%20testing/Evaluation1/Evaluation1%20protocol.docx.pdf)
 
