@@ -1,6 +1,6 @@
 ## Design Process
 
- Design Process
+ [Design Process](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Design-Process)
 
 
 ## Promotional material
