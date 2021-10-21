@@ -30,16 +30,16 @@
 
  [Storyboard](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Story-board)
 
- [Low fibelity prototype]
+ [Low fidelity prototype]
 
- [High fibelity prototype]
+ [High fidelity prototype]
 
  [Function prototype]
 
 ## Evaluation
 [Evaluation methods](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Evaluation-Methods)
 
-[Low fidelity evalution](https://github.com/Noarrrr/UQ-DECO3500-T35/blob/main/Documation/Low%20prototype%20user%20testing/Evaluation1/Evaluation1%20TAM.pdf)
+[Low fidelity evalution](https://github.com/Noarrrr/UQ-DECO3500-T35/blob/main/Documation/Low%20prototype%20user%20testing/Evaluation1/Evaluation1.pdf)
 
 **Functional prototype evaluation**
 
