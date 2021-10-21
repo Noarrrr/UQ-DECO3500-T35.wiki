@@ -61,7 +61,7 @@
 
 
 
-# New study
+# New Research for final prototype
 ## The importance of the shelter discovering system when a natural disaster occurred:
 ### 1.Disaster-Related Shelter Surveillance During the Hurricane Harvey Response
 > Schnall, A. H., Hanchey, A., Nakata, N., Wang, A., Jeddy, Z., Alva, H., Tan, C., Boehmer, T., Bayleyegn, T., & Casey-Lockyer, M. (2020). Disaster-Related Shelter Surveillance During the Hurricane Harvey Response - Texas 2017. Disaster Medicine and Public Health Preparedness, 14(1), 49–55.
