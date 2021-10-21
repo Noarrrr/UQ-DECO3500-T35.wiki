@@ -39,10 +39,10 @@
 ## Evaluation
 **Low fidelity prototype evaluation**
 
-* [Evaluation methods](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Evaluation-Methods)
-* [Functional prototype user testing protocol]
+* [Low fidelity prototype Evaluation methods](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Evaluation-Methods)
+* [Low fidelity prototype user testing protocol]
 * [Low fidelity evalution](https://github.com/Noarrrr/UQ-DECO3500-T35/blob/main/Documation/Low%20prototype%20user%20testing/Evaluation1/Evaluation1.pdf)
-[Functional prototype user testing results]
+* [Low fidelity prototype user testing results]
 
 **Functional prototype evaluation**
 
