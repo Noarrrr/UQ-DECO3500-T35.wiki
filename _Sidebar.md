@@ -34,7 +34,7 @@
 
 * Coding fidelity user testing method
 
-* Coding fidelity user testing process
+* Coding fidelity user testing protocol
 
 * Coding fidelity user testing evaluation
 
