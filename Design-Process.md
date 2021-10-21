@@ -16,7 +16,7 @@ In this section, our iteration and design process will be introduced, starting f
 ## 1. Problem Space
 When a disaster happened, the message got blocked, a lot of families lost their necessities of life, their houses and apartments were badly damaged, they are in urgent need of food, water, clothes and accommodation. Where can they ask for help? Who can they contact with? What news is worth believing? There is a gap between people’s requirements and reality. They need a special app which can help them to find the place that provides necessities after a disaster. Its navigation function is more specific than a normal map app, social function is its advantage, victims could use it to contact the shelter managers.
 ## 2. Research
-
+![](https://merituschina2021-1258737610.cos.ap-beijing.myqcloud.com/Researchmap.jpg)
 ## 3. Prototype
 ## 4. Evaluation & User Testing
 ## 5. Final Prototype
