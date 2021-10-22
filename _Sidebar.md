@@ -67,11 +67,3 @@
 ## Stand-up
 * [Week 8: record and outcomes](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Week-8:-record-and-outcomes)
 * [Week 10: record and outcomes](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Week-10:-record-and-outcomes)
-
-## Others
-
-**Individual study** 
-
-* [Yu Wang](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Yu-Wang)
-
-* [Yuanbo Zheng](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Yuanbo-Zheng)
