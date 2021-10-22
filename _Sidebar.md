@@ -18,7 +18,7 @@
 
  [Target User](Target-User) 
 
- [Academic studies](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Academic-studies)   
+ [Domain Research](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Domain-Research)   
 
  [Requirements](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Requirements)
 
