@@ -59,8 +59,7 @@ All in all, the testers thought that the main functions and principles of the pr
 
 ## 5. Final Prototype
 ![](https://merituschina2021-1258737610.cos.ap-beijing.myqcloud.com/FunctionalPro.jpg)
-# Individual Contribution
-![](https://merituschina2021-1258737610.cos.ap-beijing.myqcloud.com/IndividualContribution.png)
+
 
 ## 6. Indivual contribution
 
