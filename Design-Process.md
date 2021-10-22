@@ -37,7 +37,7 @@ There is a gap between people’s requirements and reality. They need a special 
 
 
 
-## 2. Research
+## 2. Domain Research
 ![](https://merituschina2021-1258737610.cos.ap-beijing.myqcloud.com/Researchmap.jpg)
 
 ## 3. Prototype
