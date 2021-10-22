@@ -15,6 +15,3 @@
 2. Starting to prepare the second evaluation.
 
 3. Starting to prepare all the materials for the pitch and the final delivery.
-
-# PowerPoint record for week 10 presentation
-https://drive.google.com/drive/folders/1AU7eJYZwNCOoD5vs1bgiZrBNLmoZANYe?usp=sharing
