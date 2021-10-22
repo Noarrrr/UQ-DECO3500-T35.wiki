@@ -26,8 +26,16 @@ When a disaster happened, the message got blocked, a lot of families lost their 
 ## 4. Evaluation & User Testing
 ![](https://merituschina2021-1258737610.cos.ap-beijing.myqcloud.com/Evaluationdiag3.jpg)
 ![](https://merituschina2021-1258737610.cos.ap-beijing.myqcloud.com/Evaluationdiag2.jpg)
+
 ### Results, Analysis & Summary
-[Evaluation 1](https://github.com/Noarrrr/UQ-DECO3500-T35/blob/main/Documation/Low%20prototype%20user%20testing/Evaluation1/Evaluation1.pdf) [Evaluation 2](https://github.com/Noarrrr/UQ-DECO3500-T35/tree/main/Documation/Coding%20prototype%20user%20testing/Evaluation%202)
+
+[Evaluation 1](https://github.com/Noarrrr/UQ-DECO3500-T35/blob/main/Documation/Low%20prototype%20user%20testing/Evaluation1/Evaluation1.pdf) 
+
+[Evaluation 2](https://github.com/Noarrrr/UQ-DECO3500-T35/blob/main/Documation/High%20fidelity%20prototype%20user%20testing/High%20Fidelity%20Prototype%20User%20Testing%20Analyze.pdf)
+
+All in all, the testers thought that the main functions and principles of the prototype were very clear, but they still raised some questions about the prototype. First, they think the user page needs some improvement. The jump of some buttons is very confusing, which is reflected in the conclusion of the design walkthrough. Second, users feel that some functions are not well described, and perhaps a "help" or customer service function can be added.
+
+
 ## 5. Final Prototype
 ![](https://merituschina2021-1258737610.cos.ap-beijing.myqcloud.com/FinalProduct.jpg)
 # Individual Contribution
