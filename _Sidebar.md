@@ -12,12 +12,20 @@
 
 ## Research Process
 
- [Domain Research](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Domain-Research)   
+ [Domain Research for high fidelity prototype](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Domain-Research#research-for-the-high-fidelity-prototype)   
 
- [Problem Space](Problem-Space) 
+ [Target User for high fidelity prototype](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Domain-Research#target-audience-for-the-high-fidelity-prototype) 
+
+ [Problem Space for high fidelity prototype](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Domain-Research#problem-space-for-the-high-fidelity-prototype) 
+
+ [Domain Research for low fidelity prototype](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Domain-Research#research-for-the-low-fidelity-prototype)
+
+ [Target User for low fidelity prototype](https://github.com/Noarrrr/UQ-DECO3500-T35/blob/main/Documation/Low%20prototype%20user%20testing/Evaluation1/Group%20Main()-Final.pdf)
+
+ [Problem Space for low fidelity prototype](https://github.com/Noarrrr/UQ-DECO3500-T35/blob/main/Documation/Low%20prototype%20user%20testing/Evaluation1/Group%20Main()-Final.pdf) 
 
 
- [Target User](Target-User) 
+
 
 
 
