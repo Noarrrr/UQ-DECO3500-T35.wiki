@@ -12,13 +12,13 @@
 
 ## Research Process
 
+ [Domain Research](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Domain-Research)   
 
  [Problem Space](Problem-Space) 
 
 
  [Target User](Target-User) 
 
- [Domain Research](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Domain-Research)   
 
  [Requirements](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Requirements)
 
