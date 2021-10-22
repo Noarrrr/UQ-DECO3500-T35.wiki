@@ -20,7 +20,6 @@
  [Target User](Target-User) 
 
 
- [Requirements](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Requirements)
 
 
 
