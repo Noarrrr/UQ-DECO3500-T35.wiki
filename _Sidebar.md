@@ -29,7 +29,7 @@
 
  [Low fidelity prototype](https://github.com/Noarrrr/UQ-DECO3500-T35/blob/main/Documation/lo-fi%20prototype.pdf)
 
- [High fidelity prototype]
+ [High fidelity prototype](https://github.com/Noarrrr/UQ-DECO3500-T35/blob/main/Documation/hi-fi%20prototype.pdf)
 
  [Function prototype]
 
