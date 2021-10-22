@@ -12,8 +12,6 @@
 
 ## Research Process
 
- [Domain](Domain) 
-
 
  [Problem Space](Problem-Space) 
 
