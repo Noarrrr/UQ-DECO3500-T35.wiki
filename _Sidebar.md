@@ -31,7 +31,7 @@
 
  [High fidelity prototype](https://github.com/Noarrrr/UQ-DECO3500-T35/blob/main/Documation/hi-fi%20prototype.pdf)
 
- [Function prototype]
+ [Function prototype](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Function-prototype)
 
 ## Evaluation
 **Low fidelity prototype evaluation**
