@@ -64,6 +64,6 @@ All in all, the testers thought that the main functions and principles of the pr
 
 ![](https://merituschina2021-1258737610.cos.ap-beijing.myqcloud.com/fstep.png)
 
-## 7. Indivual contribution
+## 7. Individual contribution
 
 <img src = "https://github.com/Noarrrr/UQ-DECO3500-T35/blob/main/Documation/indi.png">
