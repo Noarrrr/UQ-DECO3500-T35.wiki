@@ -15,7 +15,7 @@ For the natural disaster, considering the vulnerable population such as children
 
 Considering when a natural disaster occurred, lots of people may not have time to download an application and they may also not be willing to spend time downloading an application from an app store. Therefore, In this case, our application is free of installation for these target users.
 <br>
-
+<br>
 ## Reference List
 * Tamika .S, (12 November 2020), Natural disasters in Australia: What does the most damage? Canstar https://www.canstar.com.au/home-insurance/natural-disasters-australia/ 
 
