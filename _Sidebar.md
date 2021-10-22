@@ -47,11 +47,11 @@
 
 * [Low fidelity prototype user testing results](https://github.com/Noarrrr/UQ-DECO3500-T35/tree/main/Documation/Low%20prototype%20user%20testing/Evaluation1)
 
-** High fidelity prototype evaluation**
+**High fidelity prototype evaluation**
 
-* [High fidelity prototype user testing method](https://github.com/Noarrrr/UQ-DECO3500-T35/blob/main/Documation/Coding%20prototype%20user%20testing/Evaluation%202/Functional%20Prototype%20User%20Testing%20Methord.docx)
+* [High fidelity prototype user testing method](https://github.com/Noarrrr/UQ-DECO3500-T35/blob/main/Documation/High%20fidelity%20prototype%20user%20testing/High%20Fidelity%20Prototype%20User%20Testing%20Methord.pdf)
 
-* [High fidelity prototype user testing protocol](https://github.com/Noarrrr/UQ-DECO3500-T35/blob/main/Documation/Coding%20prototype%20user%20testing/Evaluation%202/Functional%20Prototype%20User%20Testing%20Protocol.pdf)
+* [High fidelity prototype user testing protocol](https://github.com/Noarrrr/UQ-DECO3500-T35/blob/main/Documation/High%20fidelity%20prototype%20user%20testing/High%20Fidelity%20Prototype%20User%20Testing%20Protocol.pdf)
 
 * High fidelity prototype user testing evaluation
 
