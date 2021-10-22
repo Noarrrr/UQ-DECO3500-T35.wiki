@@ -19,9 +19,10 @@ When a disaster happened, the message got blocked, a lot of families lost their 
 ![](https://merituschina2021-1258737610.cos.ap-beijing.myqcloud.com/Researchmap.jpg)
 ## 3. Prototype
 ## 4. Evaluation & User Testing
-# Evaluation & User Testing 1
-Overview -                                                                                                                                         
-The content of this part is to check whether the prototype of the improved application conforms to the concept of human-computer interaction. In each evaluation, we invited above 13 out of class anonymous testers. These experts can use the principle of interaction to better help us find the good and bad qualities of the design and determine whether it has problems. The evaluation methods we used include:                 1. Technology Acceptance Model (TAM)                                                                                                         2. Cognitive Walkthrough                                                                                                                     3. (Think Aloud)                                                                                                                            The evaluation process of the prototype will be carried out according to the protocol in the evaluation approaches. We will explain our improved protocol to users and introduce the evaluation process to ensure that the evaluation of each participant is consistent. The invited testers will give different types of feedback for different evaluation methods. These feedback results will be used for analysis and discussion, but will not be displayed in this prototype. Finally, we will sort out basic conclusions and possible solutions based on the results of the analysis.
+![](https://merituschina2021-1258737610.cos.ap-beijing.myqcloud.com/Evaluationdia.jpg)
+# Results, Analysis & Summary
+[Evaluation 1](https://github.com/Noarrrr/UQ-DECO3500-T35/blob/main/Documation/Low%20prototype%20user%20testing/Evaluation1/Evaluation1.pdf)
+[Evaluation 2]
 ## 5. Final Prototype
 # Individual Contribution
 
