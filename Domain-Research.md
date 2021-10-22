@@ -1,3 +1,4 @@
+#Research for the first prototype
 ## Why we build this application?
 ### Reason 1: The natural disaster damage assessment of Sichuan province based on grey fixed-weight cluster
 > Yao, T., Cheng, W., & Gao, H. (2016). The natural disaster damage assessment of Sichuan province based on grey fixed-weight cluster. Grey Systems, 6(3), 415–425.
@@ -61,7 +62,7 @@
 
 
 
-# New Research for final prototype
+#  Research for the final prototype
 ## The importance of the shelter discovering system when a natural disaster occurred:
 ### 1.Disaster-Related Shelter Surveillance During the Hurricane Harvey Response
 > Schnall, A. H., Hanchey, A., Nakata, N., Wang, A., Jeddy, Z., Alva, H., Tan, C., Boehmer, T., Bayleyegn, T., & Casey-Lockyer, M. (2020). Disaster-Related Shelter Surveillance During the Hurricane Harvey Response - Texas 2017. Disaster Medicine and Public Health Preparedness, 14(1), 49–55.
