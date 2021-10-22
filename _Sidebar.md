@@ -58,7 +58,7 @@
 
 ## Future Work
 
-  [Future Work(week 10 pitch, about the database and future development)](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Future-work)
+  [Future Work](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Future-work)
 
 
 
