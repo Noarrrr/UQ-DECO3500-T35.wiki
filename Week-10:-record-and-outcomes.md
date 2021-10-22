@@ -1,3 +1,5 @@
+[**Slides of stand up**](https://docs.google.com/presentation/d/16yL_wNaXmkQKXB5lTOuhZqf06wxiKGHi/edit?usp=sharing&ouid=102061122259078929713&rtpof=true&sd=true)
+
 ## Record:
 
 1. Consider the limited time, the final prototype don't need to build a datebase, simulate the interaction is enough.
