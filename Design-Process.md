@@ -6,7 +6,7 @@ This poster will help you to understand our purpose, research, the whole iterati
 [![Watch the video](https://github.com/Noarrrr/UQ-DECO3500-T35/blob/main/Documation/FindShelterCoverpage.png)](https://www.youtube.com/watch?v=MJpR0shcins)
 # Link to prototype
 [Link to download code from our GitHub](https://github.com/Noarrrr/UQ-DECO3500-T35/archive/refs/heads/main.zip)                           
-[Link for the project on UQzone](https://juliakingdom.uqcloud.net/FindShelter/login.html)                                                                                                           Steps:                                                                                                                               
+[Link for the project on UQzone](https://juliakingdom.uqcloud.net/FindShelter/login.html)                                                Steps:                                                                                                                                                                                                                                    
 1.Download the repository                                                                                                               
 2.Unzip and open the folder                                                                                                              
 3.Locate the file and open the 'login.html' in a web browser                                                                                
