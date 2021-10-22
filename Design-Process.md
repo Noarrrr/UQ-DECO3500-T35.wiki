@@ -60,7 +60,10 @@ All in all, the testers thought that the main functions and principles of the pr
 ## 5. Final Prototype
 ![](https://merituschina2021-1258737610.cos.ap-beijing.myqcloud.com/FunctionalPro.jpg)
 
+## 6. [Future work](https://github.com/Noarrrr/UQ-DECO3500-T35/wiki/Future-work)
 
-## 6. Indivual contribution
+![](https://merituschina2021-1258737610.cos.ap-beijing.myqcloud.com/fstep.png)
+
+## 7. Indivual contribution
 
 <img src = "https://github.com/Noarrrr/UQ-DECO3500-T35/blob/main/Documation/indi.png">
