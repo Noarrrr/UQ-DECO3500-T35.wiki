@@ -1,4 +1,4 @@
-#Research for the first prototype
+#  Research for the first prototype
 ## Why we build this application?
 ### Reason 1: The natural disaster damage assessment of Sichuan province based on grey fixed-weight cluster
 > Yao, T., Cheng, W., & Gao, H. (2016). The natural disaster damage assessment of Sichuan province based on grey fixed-weight cluster. Grey Systems, 6(3), 415–425.
